@@ -343,7 +343,8 @@
         "privacy": "/tillwise/privacy.html",
         "support": "/tillwise/support.html",
         "details": "/tillwise/",
-        "testflight": "https://testflight.apple.com/join/E6msPT6w"
+        "testflight": "https://testflight.apple.com/join/E6msPT6w",
+        "terms": "/tillwise/terms.html"
       }
     },
     {
@@ -371,7 +372,8 @@
         "privacy": "/mixmere/privacy.html",
         "support": "/mixmere/support.html",
         "details": "/mixmere/",
-        "testflight": "https://testflight.apple.com/join/JHuQfzxX"
+        "testflight": "https://testflight.apple.com/join/JHuQfzxX",
+        "terms": "/mixmere/terms.html"
       }
     },
     {
@@ -399,7 +401,8 @@
         "privacy": "/wherelens/privacy.html",
         "support": "/wherelens/support.html",
         "details": "/wherelens/",
-        "testflight": "https://testflight.apple.com/join/6rt2x5JU"
+        "testflight": "https://testflight.apple.com/join/6rt2x5JU",
+        "terms": "/wherelens/terms.html"
       }
     },
     {
