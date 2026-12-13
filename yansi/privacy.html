@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yansi Privacy Policy</title><link rel="stylesheet" href="style.css"></head>
+<body><main><div class="card">
+<div class="label">Yansi · Remote Desktop</div>
+<h1>Privacy Policy</h1>
+<p class="muted">Last updated December 13, 2026</p>
+<hr>
+<p>Yansi connects your own devices to each other: a computer running Yansi Host and the Yansi app on your phone, tablet or another computer. It has no accounts, no analytics and no servers run by us. We (Erdevir Labs) never receive your screen, your input, your clipboard or any personal information.</p>
+<p>This policy covers the Yansi apps for Android (Google Play and GitHub), Windows and macOS, and Yansi Host.</p>
+
+<h2>What travels between your devices</h2>
+<ul>
+<li><strong>Screen picture, keyboard and mouse or touch input</strong>, and, if you leave clipboard sharing on, <strong>copied text</strong>. These go directly from one of your paired devices to the other and are encrypted end to end with keys created when you pair them. Nobody else, including us, can read them.</li>
+<li><strong>Pairing</strong> uses a 6-digit code shown on the host. The keys made during pairing and the list of your paired computers are stored only in the app's private storage on your devices.</li>
+</ul>
+
+<h2>Connections over the internet</h2>
+<p>When a paired device is away from home, Yansi uses the open-source iroh networking library. To find each other, devices publish and look up a signed connection record (a random device ID with network addresses) through n0's public discovery service. If no direct connection can be made, the encrypted data is forwarded by a public relay server run by n0. These services see IP addresses and encrypted traffic only; they cannot read your screen or input. You can turn remote access off in Yansi Host, or set your own relay in the app settings. See <a href="https://www.iroh.computer">iroh.computer</a> for n0's terms.</p>
+
+<h2>Google Play version</h2>
+<ul>
+<li><strong>Purchases</strong>: the optional Yansi Supporter purchase uses Google Play Billing. Google processes the payment; we receive no payment details. Your Supporter status is cached on the phone so it works offline.</li>
+<li><strong>Updates and reviews</strong> use Google Play In-App Updates and In-App Review, handled by Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+</ul>
+
+<h2>Other versions</h2>
+<p>The GitHub, Windows and macOS versions check for updates by asking GitHub's public API for the latest Yansi release. This request contains no personal information.</p>
+
+<h2>Children</h2>
+<p>Yansi is a general-purpose tool and is not directed at children under 13.</p>
+
+<h2>Deleting your data</h2>
+<p>Use <em>Forget</em> on a computer in the app, or remove the device in Yansi Host. Uninstalling Yansi deletes everything it stored on that device.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+<h2>Contact</h2>
+<p>Questions: <a href="mailto:serdevir91@gmail.com?subject=Yansi%20privacy">serdevir91@gmail.com</a></p>
+<hr><p class="muted"><a href="index.html">Yansi</a> · <a href="privacy.html">Privacy Policy</a> · <a href="support.html">Support</a> · <a href="https://github.com/serdevir91/yansi/blob/main/LICENSE">License (MIT)</a></p>
+</div></main></body></html>
