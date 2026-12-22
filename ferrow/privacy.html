@@ -4,7 +4,7 @@
 <body><main><div class="card">
 <div class="label">Ferrow · Browser</div>
 <h1>Privacy Policy</h1>
-<p class="muted">Last updated December 20, 2026</p>
+<p class="muted">Last updated December 22, 2026</p>
 <hr>
 <p>Ferrow is a free, open-source web browser with a built-in ad and tracker blocker. It has no accounts, no ads, no analytics and no servers run by us. We (Erdevir Labs) never receive your browsing history, your searches or any personal information.</p>
 <p>This policy covers Ferrow for Android (Google Play and GitHub), Windows (Microsoft Store and GitHub) and macOS (Mac App Store and GitHub).</p>
@@ -23,8 +23,10 @@
 <li><strong>Websites you open</strong>: pages are loaded directly from the sites you visit. Those sites, and the services they use, have their own privacy policies. Ferrow blocks many of their ads and trackers.</li>
 <li><strong>Search and search suggestions</strong>: what you type in the address bar is sent to the search engine you chose in Settings (for example Google or DuckDuckGo) to show suggestions and results. You can turn suggestions off in Settings.</li>
 <li><strong>Filter lists</strong>: Ferrow downloads public ad blocking lists (uBlock Origin uAssets on GitHub and EasyList) about every four days. These requests contain no personal information.</li>
+<li><strong>Site icons</strong> (Windows and macOS): Ferrow loads the small icon of an https page you open from the address the page names, without cookies. Not for incognito tabs.</li>
+<li><strong>Web engine version</strong>: once a day Ferrow asks Google (Android) or Microsoft (Windows) which version of the system web engine is current, so it can tell you when yours is old. These requests contain nothing about you. On macOS it reads what the system already knows.</li>
 <li><strong>Extensions and user scripts</strong> are downloaded only when you install them, from the link you choose. They run on the sites they are made for. Installed extensions are checked for updates once a day at the Chrome Web Store. The Mac App Store version has no extensions.</li>
-<li><strong>Weather on the new tab page (optional, off by default)</strong>: if you add this widget and choose a city, Ferrow sends the city name you typed and then the city's rounded coordinates to <a href="https://open-meteo.com/en/terms">Open-Meteo</a> to get the forecast. Ferrow never asks for or sends your device's location.</li>
+<li><strong>Weather on the new tab page (optional, off by default)</strong>: if you add this widget and choose a city, Ferrow sends the city name you typed and then the city's rounded coordinates to <a href="https://open-meteo.com/en/terms">Open-Meteo</a> to get the forecast. This widget never uses your device's location.</li>
 </ul>
 
 <h2 id="ai">AI assistants (optional)</h2>
@@ -48,6 +50,9 @@
 
 <h2>Other versions</h2>
 <p>The versions from GitHub check for updates by asking GitHub's public API for the latest Ferrow release. This request contains no personal information. The Microsoft Store and the Mac App Store update their versions themselves.</p>
+
+<h2>Camera, microphone and location</h2>
+<p>Ferrow itself never uses them. A website can ask for them; it gets access only after you allow that site, and the data goes to that site, not to us. Allowed sites are stored on your device, are never synced, and can be removed in the site settings.</p>
 
 <h2>Children</h2>
 <p>Ferrow is a general-purpose web browser and is not directed at children under 13.</p>
