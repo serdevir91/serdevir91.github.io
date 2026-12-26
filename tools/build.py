@@ -192,6 +192,19 @@ def page(a):
 '''
 
 
+# The site moved to its own domain. GitHub Pages still serves a copy: installed apps
+# and old store records open it, so every page there forwards to the same path here.
+MOVED = ("<script>if(location.hostname==='serdevir91.github.io')location.replace('" + SITE
+         + "'+location.pathname+location.search+location.hash)</script>")
+
+
+def add_redirect():
+    for p in ROOT.rglob('*.html'):
+        t = p.read_text()
+        if "location.hostname==='serdevir91.github.io'" not in t and '<head>' in t:
+            p.write_text(t.replace('<head>', '<head>' + MOVED, 1))
+
+
 if __name__ == '__main__':
     (ROOT / 'index.html').write_text(index())
     for a in APPS:
@@ -202,3 +215,4 @@ if __name__ == '__main__':
     (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                       + ''.join(f'<url><loc>{SITE}{u}</loc></url>\n' for u in urls) + '</urlset>\n')
     print(len(APPS), 'apps')
+    add_redirect()
