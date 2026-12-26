@@ -1,669 +1,799 @@
 {
   "studio": "Erdevir Labs",
-  "email": "serde.dev91@gmail.com",
+  "email": "serdevir91@gmail.com",
   "playDeveloper": "https://play.google.com/store/apps/dev?id=6728487283410636967",
   "github": "https://github.com/serdevir91",
   "portfolio": "/soner-portfolio/",
-  "apps": [
-    {
-      "id": "workout_tracker",
-      "name": "Workout Tracker",
-      "category": "Fitness & 1RM Progression",
-      "type": "tool",
-      "icon": "/icons/workout_tracker.png",
-      "description": "Comprehensive gym and fitness training log app with custom routines, live set recording, volume analytics, 1RM progression charts, and sleek Obsidian AMOLED dark mode.",
-      "highlights": [
-        "Custom routines, exercise sets & rest timer",
-        "Advanced volume & muscle group progression heatmaps",
-        "Pure local storage, offline backup & Dynamic Island overlay"
-      ],
-      "tags": [
-        "Flutter",
-        "Fitness",
-        "Analytics",
-        "AMOLED Dark"
-      ],
-      "platforms": [
-        "android",
-        "ios"
-      ],
-      "testflightLive": false,
-      "links": {
-        "play": "https://play.google.com/store/apps/details?id=com.workouttracker.workout_tracker",
-        "privacy": "/workout-tracker-privacy/privacy.html",
-        "terms": "/workout-tracker-privacy/terms.html",
-        "details": "/workout-tracker/",
-        "testflight": "https://testflight.apple.com/join/rsKexDPJ"
-      }
-    },
-    {
-      "id": "my_language_tracker",
-      "name": "My Language Tracker",
-      "category": "Vocabulary & Habit Mastery",
-      "type": "tool",
-      "icon": "/icons/my_language_tracker.png",
-      "description": "Master English vocabulary through spaced repetition (SRS), 50-word adaptive placement testing, studio Oxford audio pronunciations, and Duolingo-style habit streak calendar.",
-      "highlights": [
-        "4,820+ Oxford 3000 & 5000 CEFR-graded word pool (A1-C1)",
-        "50-word adaptive placement test with instant scoring",
-        "Spaced Repetition (SRS) memory engine & studio audio"
-      ],
-      "tags": [
-        "Flutter",
-        "Oxford 5000",
-        "CEFR",
-        "SRS Algorithm",
-        "100% Offline"
-      ],
-      "platforms": [
-        "android",
-        "ios"
-      ],
-      "testflightLive": false,
-      "links": {
-        "play": "https://play.google.com/store/apps/details?id=www.mylanguagetracker.app",
-        "privacy": "/my-language-tracker-privacy/privacy.html",
-        "terms": "/my-language-tracker-privacy/terms.html",
-        "details": "/my_language_tracker/",
-        "testflight": "https://testflight.apple.com/join/R7KVbU4S"
-      }
-    },
-    {
-      "id": "core_defender",
-      "name": "Core Defender: Rogue Survivor",
-      "category": "Roguelike Defense RPG",
-      "type": "game",
-      "icon": "/icons/core_defender.png",
-      "description": "Defend the Ancient Energy Core against relentless alien insectoid swarms. Choose dynamic hero perks, synthesize legendary turrets, and conquer endless cosmic waves.",
-      "highlights": [
-        "Google Play Games Services v2 leaderboards & 30 achievements",
-        "Dynamic hero synergies, turret synthesis & scrap bounties",
-        "High-performance Godot engine with smooth 60 FPS"
-      ],
-      "tags": [
-        "Godot",
-        "Roguelike",
-        "Tower Defense"
-      ],
-      "platforms": [
-        "android",
-        "ios",
-        "windows"
-      ],
-      "testflightLive": false,
-      "links": {
-        "play": "https://play.google.com/store/apps/details?id=www.coredefender.app",
-        "msstore": "https://apps.microsoft.com/detail/9NNHWLW1WMQL",
-        "privacy": "/core-defender-privacy/privacy.html",
-        "terms": "/core-defender-privacy/terms.html",
-        "details": "/core_defender/",
-        "testflight": "https://testflight.apple.com/join/CCYhvd91"
-      }
-    },
-    {
-      "id": "autoshare",
-      "name": "AutoShare",
-      "category": "Cross-Platform Local Transfer",
-      "type": "tool",
-      "icon": "/icons/autoshare.png",
-      "description": "Ultra-fast local Wi-Fi file sharing tool between Android and Windows devices featuring UDP auto-discovery, PIN pairing, zero data quota consumption, and queue management.",
-      "highlights": [
-        "Zero mobile internet quota consumption",
-        "High-speed local peer-to-peer Wi-Fi network (80+ MB/s)",
-        "Windows Microsoft Store native app & Android companion"
-      ],
-      "tags": [
-        "Flutter",
-        "Networking"
-      ],
-      "platforms": [
-        "android",
-        "ios",
-        "windows"
-      ],
-      "testflightLive": false,
-      "links": {
-        "play": "https://play.google.com/store/apps/details?id=com.autoshare.app",
-        "msstore": "https://apps.microsoft.com/detail/9PGM24F50VR8",
-        "privacy": "/autoshare-privacy-policy/privacy.html",
-        "terms": "/autoshare-privacy-policy/terms.html",
-        "details": "/autoshare/",
-        "testflight": "https://testflight.apple.com/join/67VcQRs6"
-      }
-    },
-    {
-      "id": "markdown_keeper",
-      "name": "Markdown Keeper",
-      "category": "Notes & Infinite Concept Map",
-      "type": "tool",
-      "icon": "/icons/markdown_keeper.png",
-      "description": "Next-generation Markdown note-taking and visual concept mapping app with Google Drive cloud sync, checklists, voice/image attachments, and hierarchical mind mapping.",
-      "highlights": [
-        "Dual view: Keep Masonry Grid & Infinite Concept Map",
-        "Automatic Google Drive personal cloud synchronization",
-        "Single & Bulk Markdown (.md / ZIP) Import & Export"
-      ],
-      "tags": [
-        "Flutter",
-        "Markdown",
-        "Concept Map"
-      ],
-      "platforms": [
-        "android",
-        "ios",
-        "windows"
-      ],
-      "testflightLive": false,
-      "links": {
-        "play": "https://play.google.com/store/apps/details?id=www.markdownkeeper.app",
-        "msstore": "https://apps.microsoft.com/detail/9P03P665MMTC",
-        "privacy": "/markdown-keeper-privacy/privacy.html",
-        "terms": "/markdown-keeper-privacy/terms.html",
-        "details": "/markdown_keeper/",
-        "testflight": "https://testflight.apple.com/join/36ZY1gA2"
-      }
-    },
-    {
-      "id": "supzip",
-      "name": "SupZip: File Manager & Unzip",
-      "category": "Archive & File Explorer",
-      "type": "tool",
-      "icon": "/icons/supzip.png",
-      "description": "Opens, makes and tidies up archives. Version 2.0 has a new engine written in Rust, a new phone app and a PC app with tabs and two panes.",
-      "highlights": [
-        "Opens ZIP, 7z, RAR, TAR, GZ, BZ2, XZ and ZST archives",
-        "AES-256 passwords for ZIP and 7z",
-        "Space map, clean up and light, dark or black theme"
-      ],
-      "tags": [
-        "Rust",
-        "ZIP & RAR"
-      ],
-      "platforms": [
-        "android",
-        "ios",
-        "windows"
-      ],
-      "testflightLive": false,
-      "links": {
-        "play": "https://play.google.com/store/apps/details?id=www.subzip.app",
-        "msstore": "https://apps.microsoft.com/detail/9MV22F9W72FC",
-        "privacy": "/subzip-privacy-policy/privacy.html",
-        "terms": "/subzip-privacy-policy/terms.html",
-        "details": "/supzip/",
-        "testflight": "https://testflight.apple.com/join/MBpbdFRx"
-      }
-    },
-    {
-      "id": "sneaky_rogue",
-      "name": "Snakey Rogue: Pixel Snake RPG",
-      "category": "2D Roguelike Arcade Crawler",
-      "type": "game",
-      "icon": "/icons/sneaky_rogue.png",
-      "description": "Classic snake meets roguelike dungeon crawler! Slither through 15 unique dungeons, stack synergies with Rare/Epic perk cards, collect apples, and fight deadly bosses.",
-      "highlights": [
-        "15 Handcrafted dungeon maps with portal gates & traps",
-        "Upgrade cards (Fireball, Ghost Phase, Magnet)",
-        "4 playable snake heroes with distinct stats & permanent shop"
-      ],
-      "tags": [
-        "Flutter",
-        "Flame Engine",
-        "Pixel Art"
-      ],
-      "platforms": [
-        "android",
-        "ios",
-        "windows"
-      ],
-      "testflightLive": false,
-      "links": {
-        "play": "https://play.google.com/store/apps/details?id=com.sneakyrogue.app",
-        "msstore": "https://apps.microsoft.com/detail/9PJTFGMG98WF",
-        "privacy": "/sneaky-rogue-privacy/privacy.html",
-        "terms": "/sneaky-rogue-privacy/terms.html",
-        "details": "/sneaky_rogue/",
-        "testflight": "https://testflight.apple.com/join/V6PjGEan"
-      }
-    },
-    {
-      "id": "flappy_rogue",
-      "name": "Flappy Rogue",
-      "category": "Roguelite Arcade Runner",
-      "type": "game",
-      "icon": "/icons/flappy_rogue.png",
-      "description": "Fast-paced arcade game combining classic flappy physics with rogue-lite ability upgrades, dynamic obstacle generation, and unlockable character skins.",
-      "highlights": [
-        "Addictive rogue-lite powerups & character progression",
-        "Dynamic high-score ranking & Google Play Leaderboards",
-        "Smooth 60 FPS offline arcade action"
-      ],
-      "tags": [
-        "Flutter",
-        "Flame Engine",
-        "Arcade",
-        "High-Score"
-      ],
-      "platforms": [
-        "android",
-        "ios"
-      ],
-      "testflightLive": false,
-      "links": {
-        "play": "https://play.google.com/store/apps/details?id=www.flappyrogue.app",
-        "privacy": "/flappy-rogue-privacy/privacy.html",
-        "terms": "/flappy-rogue-privacy/terms.html",
-        "details": "/flappy_rogue/",
-        "testflight": "https://testflight.apple.com/join/XX4dKJS3"
-      }
-    },
-    {
-      "id": "ezan_vakti",
-      "name": "Ezan Vakti: Prayer Times Qibla",
-      "category": "Islamic Worship Assistant",
-      "type": "tool",
-      "icon": "/icons/ezan_vakti.png",
-      "description": "Accurate GPS-based prayer times, live high-precision Qibla compass, Holy Quran with multilingual translations, digital tasbih with haptic feedback, and monthly spiritual goals.",
-      "highlights": [
-        "High-precision GPS prayer calculations & background adhan",
-        "Live sensor-driven Qibla finder compass & Holy Days calendar",
-        "Prayer times also work offline, no account needed"
-      ],
-      "tags": [
-        "Flutter",
-        "Prayer Times",
-        "Quran",
-        "Qibla"
-      ],
-      "platforms": [
-        "android",
-        "ios"
-      ],
-      "testflightLive": false,
-      "links": {
-        "play": "https://play.google.com/store/apps/details?id=com.erdevirlabs.athan_premium",
-        "privacy": "/ezan-vakti-privacy/privacy.html",
-        "terms": "/ezan-vakti-privacy/terms.html",
-        "details": "/ezan_vakti_premium/",
-        "testflight": "https://testflight.apple.com/join/eG3Aw1ZG"
-      }
-    },
-    {
-      "id": "roadster_challenge",
-      "name": "Roadster Challenge",
-      "category": "High-Speed Cyber Racing",
-      "type": "game",
-      "icon": "/icons/roadster_challenge.png",
-      "description": "Pulse-pounding 3D arcade endless highway racing built in Unity. Weave between dense multi-lane traffic, trigger explosive nitro boosts, and build your dream futuristic garage.",
-      "highlights": [
-        "Procedural 4-lane highway with dynamic speed chevrons & hazards",
-        "Vehicle tuning garage, nitro recharge upgrades & unlockable chassis",
-        "Procedural synthwave audio synchronized with engine RPM"
-      ],
-      "tags": [
-        "Unity",
-        "Arcade",
-        "Racing"
-      ],
-      "platforms": [
-        "android",
-        "ios"
-      ],
-      "testflightLive": false,
-      "links": {
-        "play": "https://play.google.com/store/apps/details?id=www.roadsterchallenge.app",
-        "privacy": "/roadster-challenge-privacy/privacy.html",
-        "terms": "/roadster-challenge-privacy/terms.html",
-        "details": "/roadster_challenge/",
-        "testflight": "https://testflight.apple.com/join/F9kNWQ5h"
-      }
-    },
-    {
-      "id": "tillwise",
-      "name": "Tillwise: Receipt Scanner",
-      "category": "Receipts & Expense Reports",
-      "type": "tool",
-      "icon": "/icons/tillwise.png",
-      "description": "Receipt scanner and expense reports for iPhone. Text is read on the device, so receipts stay private.",
-      "highlights": [
-        "On-device receipt reading with editable fields",
-        "Fields the app is unsure about are marked \"Check this\"",
-        "Expense reports and export"
-      ],
-      "tags": [
-        "SwiftUI",
-        "Vision OCR",
-        "On-device"
-      ],
-      "platforms": [
-        "ios"
-      ],
-      "testflightLive": false,
-      "links": {
-        "privacy": "/tillwise/privacy.html",
-        "support": "/tillwise/support.html",
-        "details": "/tillwise/",
-        "testflight": "https://testflight.apple.com/join/E6msPT6w",
-        "terms": "/tillwise/terms.html"
-      }
-    },
-    {
-      "id": "mixmere",
-      "name": "Mixmere: Color Pour Puzzle",
-      "category": "Color Pour Puzzle",
-      "type": "game",
-      "icon": "/icons/mixmere.png",
-      "description": "Pour, blend and match the target color. 300 handcrafted puzzles and a new daily mix every day.",
-      "highlights": [
-        "300 handcrafted color puzzles",
-        "Daily Mix shared by all players",
-        "Hints and undos paid with earned drops"
-      ],
-      "tags": [
-        "SwiftUI",
-        "Puzzle",
-        "Daily"
-      ],
-      "platforms": [
-        "ios"
-      ],
-      "testflightLive": false,
-      "links": {
-        "privacy": "/mixmere/privacy.html",
-        "support": "/mixmere/support.html",
-        "details": "/mixmere/",
-        "testflight": "https://testflight.apple.com/join/JHuQfzxX",
-        "terms": "/mixmere/terms.html"
-      }
-    },
-    {
-      "id": "wherelens",
-      "name": "Wherelens: Daily Geo Guess",
-      "category": "Daily Geo Guessing Game",
-      "type": "game",
-      "icon": "/icons/wherelens.png",
-      "description": "Look around a real street, drop your pin on the map and see how close you got. Five new places every day, the same for everyone.",
-      "highlights": [
-        "Real street scenes from Apple Maps Look Around",
-        "5 rounds a day, up to 25,000 points",
-        "Same daily places for every player"
-      ],
-      "tags": [
-        "SwiftUI",
-        "MapKit",
-        "Geo Game"
-      ],
-      "platforms": [
-        "ios"
-      ],
-      "testflightLive": false,
-      "links": {
-        "privacy": "/wherelens/privacy.html",
-        "support": "/wherelens/support.html",
-        "details": "/wherelens/",
-        "testflight": "https://testflight.apple.com/join/6rt2x5JU",
-        "terms": "/wherelens/terms.html"
-      }
-    },
-    {
-      "id": "blockgrove",
-      "name": "Blockgrove: Garden Blocks",
-      "category": "Block Puzzle & Garden",
-      "type": "game",
-      "icon": "/icons/blockgrove.png",
-      "description": "A calm 8×8 block puzzle in a hand-carved wooden tray. Cleared lines earn leaves that grow your own garden.",
-      "highlights": [
-        "8×8 tray with classic line clears",
-        "Daily Grove and 60 Bloom Quests",
-        "12-plot garden that grows as you play"
-      ],
-      "tags": [
-        "SwiftUI",
-        "Block Puzzle",
-        "Relaxing"
-      ],
-      "platforms": [
-        "ios"
-      ],
-      "testflightLive": false,
-      "links": {
-        "privacy": "/blockgrove/privacy.html",
-        "terms": "/blockgrove/terms.html",
-        "details": "/blockgrove/",
-        "testflight": "https://testflight.apple.com/join/8AhNq3eE"
-      }
-    },
-    {
-      "id": "homespun",
-      "name": "Homespun: Aesthetic Widgets",
-      "category": "Home & Lock Screen Widgets",
-      "type": "tool",
-      "icon": "/icons/homespun.png",
-      "description": "A cozy studio for your iPhone Home Screen and Lock Screen. Design a widget in the app, then place it from the widget gallery.",
-      "highlights": [
-        "Seven kinds of widgets",
-        "Home Screen and Lock Screen designs",
-        "Live preview while you design"
-      ],
-      "tags": [
-        "SwiftUI",
-        "WidgetKit",
-        "Personalization"
-      ],
-      "platforms": [
-        "ios"
-      ],
-      "testflightLive": false,
-      "links": {
-        "privacy": "/homespun/privacy.html",
-        "terms": "/homespun/terms.html",
-        "details": "/homespun/",
-        "testflight": "https://testflight.apple.com/join/YJZNJNUE"
-      }
-    },
-    {
-      "id": "unbolt",
-      "name": "Unbolt: Screw Puzzle",
-      "category": "Screw-Removal Puzzle",
-      "type": "game",
-      "icon": "/icons/unbolt.png",
-      "description": "A tactile screw-removal puzzle on a restorer's workshop wall. Every cleared board restores a classic workshop antique.",
-      "highlights": [
-        "300+ levels of overlapping plates",
-        "20 antiques to restore",
-        "Daily Workbench and X-ray view"
-      ],
-      "tags": [
-        "SwiftUI",
-        "Puzzle",
-        "Haptics"
-      ],
-      "platforms": [
-        "ios"
-      ],
-      "testflightLive": false,
-      "links": {
-        "privacy": "/unbolt/privacy.html",
-        "terms": "/unbolt/terms.html",
-        "details": "/unbolt/",
-        "testflight": "https://testflight.apple.com/join/BrWSK7Fv"
-      }
-    },
-    {
-      "id": "wordloom",
-      "name": "Wordloom: Word Puzzle",
-      "category": "Crossword Word Game",
-      "type": "game",
-      "icon": "/icons/wordloom.png",
-      "description": "A crossword-style word game on a weaver's table. Swipe across the letters to spell words; every solved puzzle weaves a band of a city tapestry.",
-      "highlights": [
-        "180 levels and 12 city tapestries",
-        "Daily Weave",
-        "Word of the Day"
-      ],
-      "tags": [
-        "SwiftUI",
-        "Word Game",
-        "Daily"
-      ],
-      "platforms": [
-        "ios"
-      ],
-      "testflightLive": false,
-      "links": {
-        "privacy": "/wordloom/privacy.html",
-        "terms": "/wordloom/terms.html",
-        "details": "/wordloom/",
-        "testflight": "https://testflight.apple.com/join/kD8pPa4G"
-      }
-    },
-    {
-      "id": "stridemap",
-      "name": "Stridemap: Walking Journeys",
-      "category": "Virtual Walking Journeys",
-      "type": "tool",
-      "icon": "/icons/stridemap.png",
-      "description": "Turn everyday steps into virtual journeys along famous real-world routes. Reach landmarks and collect illustrated postcards.",
-      "highlights": [
-        "12 iconic world routes",
-        "Illustrated postcards and certificates",
-        "Daily walking journal with Apple Health steps"
-      ],
-      "tags": [
-        "SwiftUI",
-        "HealthKit",
-        "Fitness"
-      ],
-      "platforms": [
-        "ios"
-      ],
-      "testflightLive": false,
-      "links": {
-        "privacy": "/stridemap/privacy.html",
-        "terms": "/stridemap/terms.html",
-        "details": "/stridemap/",
-        "testflight": "https://testflight.apple.com/join/TJ94jn9p"
-      }
-    },
-    {
-      "id": "fastwell",
-      "name": "Fastwell - Fasting Tracker",
-      "category": "Intermittent Fasting",
-      "type": "tool",
-      "icon": "/icons/fastwell.png",
-      "description": "A calm intermittent fasting timer with gentle stages, water and weight tracking, and a private journal.",
-      "highlights": [
-        "Fasting timer with eating window",
-        "Plans for every rhythm",
-        "Water, weight and Apple Health"
-      ],
-      "tags": [
-        "SwiftUI",
-        "HealthKit",
-        "Wellness"
-      ],
-      "platforms": [
-        "ios"
-      ],
-      "testflightLive": false,
-      "links": {
-        "privacy": "/fastwell/privacy.html",
-        "terms": "/fastwell/terms.html",
-        "details": "/fastwell/",
-        "testflight": "https://testflight.apple.com/join/BQ5aVTZe"
-      }
-    },
-    {
-      "id": "parca_takip_erp",
-      "name": "Parça Takip ERP",
-      "category": "Manufacturing ERP",
-      "type": "tool",
-      "icon": "",
-      "description": "An ERP for manufacturing companies that runs on your own server: projects, BOMs, drawings, purchasing, stock, work orders, sales, finance and staff.",
-      "highlights": [
-        "Bills of materials, drawings and QR-labelled parts",
-        "Purchasing, stock and work orders in one place",
-        "Self-hosted: desktop, web and Android clients"
-      ],
-      "tags": [
-        "Python",
-        "Self-hosted",
-        "Open source",
-        "GPL v3"
-      ],
-      "platforms": [
-        "web",
-        "windows",
-        "android"
-      ],
-      "testflightLive": false,
-      "links": {
-        "github": "https://github.com/serdevir91/parca-takip-erp"
-      }
-    },
-    {
-      "id": "openscad_ai",
-      "name": "OpenSCAD AI",
-      "category": "3D AI CAD Studio",
-      "type": "tool",
-      "icon": "/icons/openscad_ai.png",
-      "description": "Transform natural language prompts into parametric, 3D-printable OpenSCAD CAD models powered by state-of-the-art artificial intelligence models.",
-      "highlights": [
-        "Text-to-CAD prompt generation",
-        "Instant OpenSCAD code compilation",
-        "Ready for 3D printer STL export"
-      ],
-      "tags": [
-        "Python",
-        "AI / LLM",
-        "3D Printing",
-        "CAD"
-      ],
-      "platforms": [
-        "web",
-        "windows"
-      ],
-      "testflightLive": false,
-      "links": {
-        "github": "https://github.com/serdevir91/openscad-ai",
-        "web": "/openscad-ai/"
-      }
-    },
-    {
-      "id": "stokapp",
-      "name": "Stokapp",
-      "category": "Inventory & Stock Manager",
-      "type": "tool",
-      "icon": "/icons/stokapp.png",
-      "description": "Sleek stock and inventory management web & desktop application featuring real-time barcode scanning, revenue and profit/loss visual analytics, low-stock notifications, and Excel data import/export.",
-      "highlights": [
-        "Real-time inventory tracking & barcode support",
-        "Financial revenue, cost & profit analytics",
-        "Excel / CSV data export and backup"
-      ],
-      "tags": [
-        "React",
-        "Vite",
-        "Tailwind",
-        "Desktop / Web"
-      ],
-      "platforms": [
-        "web",
-        "windows"
-      ],
-      "testflightLive": false,
-      "links": {
-        "github": "https://github.com/serdevir91/Stokapp",
-        "web": "/Stokapp/"
-      }
-    }
-  ],
   "legalOnly": [
     {
       "name": "Chronicle Lens",
       "icon": "/icons/chronicle_lens.png",
       "privacy": "/chronicle-lens-legal/privacy.html",
       "terms": "/chronicle-lens-legal/terms.html"
+    }
+  ],
+  "apps": [
+    {
+      "id": "supzip",
+      "name": "SupZip",
+      "kind": "tool",
+      "line": "Opens, makes and cleans up archives on your phone and PC.",
+      "text": "SupZip opens ZIP, 7z, RAR, TAR and ZST files, and packs your own with a password. It also shows what fills your storage and helps you clear it.",
+      "points": [
+        "Opens ZIP, 7z, RAR, TAR, GZ, BZ2, XZ and ZST",
+        "AES-256 passwords for ZIP and 7z",
+        "A map of your storage, and a clean-up list you check yourself",
+        "A separate PC app with tabs and two panes"
+      ],
+      "colors": {
+        "bg": "#1c66cf",
+        "ink": "#ffffff",
+        "btn": "#ffc548",
+        "btnInk": "#1b1300"
+      },
+      "icon": "/icons/supzip.png",
+      "links": {
+        "play": "https://play.google.com/store/apps/details?id=www.subzip.app",
+        "msstore": "https://apps.microsoft.com/detail/9MV22F9W72FC",
+        "privacy": "/subzip-privacy-policy/privacy.html",
+        "terms": "/subzip-privacy-policy/terms.html"
+      },
+      "soon": [
+        "ios"
+      ],
+      "orient": "tall"
+    },
+    {
+      "id": "workout_tracker",
+      "name": "Workout Tracker",
+      "kind": "tool",
+      "line": "A gym log that tells you what to lift next.",
+      "text": "Log sets, reps and weight while you train. Workout Tracker keeps your personal records, shows which muscles have recovered and times your rest.",
+      "points": [
+        "Hundreds of exercises, each with an animated figure",
+        "Ready programs, or build your own",
+        "Estimated one-rep max, volume and recovery for each muscle",
+        "Your training log stays on your phone"
+      ],
+      "colors": {
+        "bg": "#0d120d",
+        "ink": "#f1f7e6",
+        "btn": "#c9f03a",
+        "btnInk": "#10160a"
+      },
+      "icon": "/icons/workout_tracker.png",
+      "links": {
+        "play": "https://play.google.com/store/apps/details?id=com.workouttracker.workout_tracker",
+        "privacy": "/workout-tracker-privacy/privacy.html",
+        "terms": "/workout-tracker-privacy/terms.html"
+      },
+      "soon": [
+        "windows",
+        "ios"
+      ],
+      "orient": "tall"
+    },
+    {
+      "id": "ezan_vakti",
+      "name": "Ezan Vakti",
+      "kind": "tool",
+      "line": "Prayer times, athan, Qibla and the Quran.",
+      "text": "Prayer times are calculated on your phone and checked against an online source, so they still work without a connection. Each prayer can have its own athan or reminder.",
+      "points": [
+        "Athan at the exact minute",
+        "Live Qibla compass",
+        "Quran with translation and verse-by-verse audio",
+        "Turkish, English, Arabic and Persian"
+      ],
+      "colors": {
+        "bg": "#0c4a33",
+        "ink": "#fbf4de",
+        "btn": "#e3bd5a",
+        "btnInk": "#22180a"
+      },
+      "icon": "/icons/ezan_vakti.png",
+      "links": {
+        "play": "https://play.google.com/store/apps/details?id=com.erdevirlabs.athan_premium",
+        "privacy": "/ezan-vakti-privacy/privacy.html",
+        "terms": "/ezan-vakti-privacy/terms.html"
+      },
+      "soon": [
+        "windows",
+        "ios"
+      ],
+      "orient": "tall"
+    },
+    {
+      "id": "sneaky_rogue",
+      "name": "Snakey Rogue",
+      "kind": "game",
+      "line": "Snake, with power-up cards and dungeons.",
+      "text": "The snake game you know, turned into a dungeon run. Each level lets you pick one card, and the cards change how you play.",
+      "points": [
+        "Four snakes with different strengths",
+        "15 dungeon maps",
+        "A daily run that is the same for everyone",
+        "Works offline"
+      ],
+      "colors": {
+        "bg": "#0b1f14",
+        "ink": "#eafbe9",
+        "btn": "#b8ee3c",
+        "btnInk": "#0c1606"
+      },
+      "icon": "/icons/sneaky_rogue.png",
+      "links": {
+        "play": "https://play.google.com/store/apps/details?id=com.sneakyrogue.app",
+        "msstore": "https://apps.microsoft.com/detail/9PJTFGMG98WF",
+        "privacy": "/sneaky-rogue-privacy/privacy.html",
+        "terms": "/sneaky-rogue-privacy/terms.html"
+      },
+      "soon": [
+        "ios"
+      ],
+      "orient": "tall"
+    },
+    {
+      "id": "autoshare",
+      "name": "AutoShare",
+      "kind": "tool",
+      "line": "Sends files between phone and PC over your own Wi-Fi.",
+      "text": "Pair two devices with a QR code and send files, folders and text straight across your network. Nothing goes through a server and it uses no mobile data.",
+      "points": [
+        "Pair by QR code or PIN",
+        "Send photos, folders, notes and clipboard text",
+        "Encrypted transfers when you want them",
+        "Interrupted transfers continue where they stopped"
+      ],
+      "colors": {
+        "bg": "#4a1fd0",
+        "ink": "#ffffff",
+        "btn": "#7df0cb",
+        "btnInk": "#07231a"
+      },
+      "icon": "/icons/autoshare.png",
+      "links": {
+        "play": "https://play.google.com/store/apps/details?id=com.autoshare.app",
+        "msstore": "https://apps.microsoft.com/detail/9PGM24F50VR8",
+        "privacy": "/autoshare-privacy-policy/privacy.html",
+        "terms": "/autoshare-privacy-policy/terms.html"
+      },
+      "soon": [
+        "ios"
+      ],
+      "orient": "tall"
+    },
+    {
+      "id": "markdown_keeper",
+      "name": "Markdown Keeper",
+      "kind": "tool",
+      "line": "Markdown notes that link into a map.",
+      "text": "Write in Markdown, link one note to another and see the whole set as a map. Notes are plain files you can export at any time.",
+      "points": [
+        "Mind map and link graph",
+        "Checklists, reminders and templates",
+        "Optional sync with your own Google Drive",
+        "Export every note as .md or ZIP"
+      ],
+      "colors": {
+        "bg": "#f7b500",
+        "ink": "#1b1400",
+        "btn": "#1b1400",
+        "btnInk": "#ffd55c"
+      },
+      "icon": "/icons/markdown_keeper.png",
+      "links": {
+        "play": "https://play.google.com/store/apps/details?id=www.markdownkeeper.app",
+        "msstore": "https://apps.microsoft.com/detail/9P03P665MMTC",
+        "privacy": "/markdown-keeper-privacy/privacy.html",
+        "terms": "/markdown-keeper-privacy/terms.html"
+      },
+      "soon": [
+        "ios"
+      ],
+      "orient": "tall"
+    },
+    {
+      "id": "flappy_rogue",
+      "name": "Flappy Rogue",
+      "kind": "game",
+      "line": "One-tap flying with relics and wardens.",
+      "text": "Tap to fly through four lands. Collect relics that change your run and beat the warden that guards the end of each land.",
+      "points": [
+        "Four lands, each with its own warden",
+        "Relics that combine into sets",
+        "A weekly course that is the same for everyone",
+        "Works offline"
+      ],
+      "colors": {
+        "bg": "#3a1766",
+        "ink": "#fff3dc",
+        "btn": "#ffc93c",
+        "btnInk": "#2a1500"
+      },
+      "icon": "/icons/flappy_rogue.png",
+      "links": {
+        "play": "https://play.google.com/store/apps/details?id=www.flappyrogue.app",
+        "privacy": "/flappy-rogue-privacy/privacy.html",
+        "terms": "/flappy-rogue-privacy/terms.html"
+      },
+      "soon": [
+        "windows",
+        "ios"
+      ],
+      "orient": "tall"
+    },
+    {
+      "id": "my_language_tracker",
+      "name": "My Language Tracker",
+      "kind": "tool",
+      "line": "Vocabulary by level, reviewed just before you forget it.",
+      "text": "Learn words by CEFR level, from A1 upward. The app plans your reviews and shows how well you remember.",
+      "points": [
+        "Lessons, listening and grammar units",
+        "A placement test to find your level",
+        "Memory statistics for every word",
+        "Works offline"
+      ],
+      "colors": {
+        "bg": "#1d1147",
+        "ink": "#f4efff",
+        "btn": "#ff7bb0",
+        "btnInk": "#2b0616"
+      },
+      "icon": "/icons/my_language_tracker.png",
+      "links": {
+        "play": "https://play.google.com/store/apps/details?id=www.mylanguagetracker.app",
+        "privacy": "/my-language-tracker-privacy/privacy.html",
+        "terms": "/my-language-tracker-privacy/terms.html"
+      },
+      "soon": [
+        "windows",
+        "ios"
+      ],
+      "orient": "tall"
+    },
+    {
+      "id": "roadster_challenge",
+      "name": "Roadster Challenge",
+      "kind": "game",
+      "line": "Dodge traffic, outrun the police, flip over the wreck.",
+      "text": "An endless street race for one thumb. Ride the walls, jump the pileups and see how long you can keep the police behind you.",
+      "points": [
+        "19 cars",
+        "Ramps, wall rides and mid-air flips",
+        "Police chases and boss drivers",
+        "Works offline"
+      ],
+      "colors": {
+        "bg": "#0a1a4a",
+        "ink": "#ffffff",
+        "btn": "#ff7a1a",
+        "btnInk": "#230d00"
+      },
+      "icon": "/icons/roadster_challenge.png",
+      "links": {
+        "play": "https://play.google.com/store/apps/details?id=www.roadsterchallenge.app",
+        "privacy": "/roadster-challenge-privacy/privacy.html",
+        "terms": "/roadster-challenge-privacy/terms.html"
+      },
+      "soon": [
+        "windows",
+        "ios"
+      ],
+      "orient": "tall"
+    },
+    {
+      "id": "core_defender",
+      "name": "Core Defender",
+      "kind": "game",
+      "line": "Hold the core against the horde.",
+      "text": "A survivor game and a tower defense in one. Walk, shoot, build turrets, then fuse two weapons into something worse.",
+      "points": [
+        "Weapon fusions and evolving upgrades",
+        "Turrets and walls you place yourself",
+        "Leaderboards and achievements",
+        "Works offline"
+      ],
+      "colors": {
+        "bg": "#17110b",
+        "ink": "#f6e7c8",
+        "btn": "#58d6e8",
+        "btnInk": "#04181c"
+      },
+      "icon": "/icons/core_defender.png",
+      "links": {
+        "play": "https://play.google.com/store/apps/details?id=www.coredefender.app",
+        "msstore": "https://apps.microsoft.com/detail/9NNHWLW1WMQL",
+        "privacy": "/core-defender-privacy/privacy.html",
+        "terms": "/core-defender-privacy/terms.html"
+      },
+      "soon": [
+        "ios"
+      ],
+      "orient": "wide"
+    },
+    {
+      "id": "unbolt",
+      "name": "Unbolt",
+      "kind": "game",
+      "line": "A screw puzzle on a restorer’s workbench.",
+      "text": "Back out the screws, free the plates and restore an old typewriter, clock or radio piece by piece.",
+      "points": [
+        "Hundreds of boards",
+        "20 antiques to restore",
+        "A new daily board",
+        "Hold the board for an X-ray view"
+      ],
+      "colors": {
+        "bg": "#e3cfa6",
+        "ink": "#2c1a08",
+        "btn": "#6b3d14",
+        "btnInk": "#fff3da"
+      },
+      "icon": "/icons/unbolt.png",
+      "links": {
+        "play": "https://play.google.com/store/apps/details?id=com.erdevirlabs.unbolt",
+        "privacy": "/unbolt/privacy.html",
+        "terms": "/unbolt/terms.html"
+      },
+      "soon": [
+        "windows",
+        "ios"
+      ],
+      "orient": "tall"
+    },
+    {
+      "id": "ferrow",
+      "name": "Ferrow",
+      "kind": "tool",
+      "line": "A light browser that blocks ads. Free, with no ads of its own.",
+      "text": "Ferrow has an ad and tracker blocker built in and shows you what it stopped on each page. It is open source, and there is nothing to buy.",
+      "points": [
+        "Rust blocking engine with community filter lists",
+        "Tabs you are not using go to sleep",
+        "Phone, Windows and Mac",
+        "No tracking"
+      ],
+      "colors": {
+        "bg": "#0f3b5c",
+        "ink": "#eef8ff",
+        "btn": "#5cc6ff",
+        "btnInk": "#03202f"
+      },
+      "icon": "/icons/ferrow.png",
+      "links": {
+        "msstore": "https://apps.microsoft.com/detail/9NBJZFPXRDNW",
+        "github": "https://github.com/serdevir91/ferrow",
+        "privacy": "/ferrow/privacy.html"
+      },
+      "soon": [
+        "android"
+      ],
+      "orient": "tall"
+    },
+    {
+      "id": "yansi",
+      "name": "Yansi",
+      "kind": "tool",
+      "line": "Your own Mac or PC, on your phone.",
+      "text": "Yansi shows your computer’s screen on another device and lets you control it. It connects directly, encrypts everything and needs no account.",
+      "points": [
+        "Sharp, low-delay video",
+        "Touch, trackpad, keyboard and mouse",
+        "Pair once with a 6-digit code",
+        "Open source"
+      ],
+      "colors": {
+        "bg": "#142457",
+        "ink": "#eef2ff",
+        "btn": "#7fa8ff",
+        "btnInk": "#071237"
+      },
+      "icon": "/icons/yansi.png",
+      "links": {
+        "msstore": "https://apps.microsoft.com/detail/9NHR51QSFFB8",
+        "github": "https://github.com/serdevir91/yansi",
+        "privacy": "/yansi/privacy.html"
+      },
+      "soon": [
+        "android"
+      ],
+      "orient": "tall"
+    },
+    {
+      "id": "blockgrove",
+      "name": "Blockgrove",
+      "kind": "game",
+      "line": "An 8×8 block puzzle that grows a garden.",
+      "text": "Place blocks in a wooden tray and clear lines. Every line you clear waters your garden.",
+      "points": [
+        "A classic endless board",
+        "A new daily board",
+        "60 quests",
+        "No timer"
+      ],
+      "colors": {
+        "bg": "#2f4a1c",
+        "ink": "#f7f1dd",
+        "btn": "#d9b45a",
+        "btnInk": "#241a05"
+      },
+      "icon": "/icons/blockgrove.png",
+      "links": {
+        "privacy": "/blockgrove/privacy.html",
+        "terms": "/blockgrove/terms.html"
+      },
+      "soon": [
+        "android",
+        "windows",
+        "ios"
+      ],
+      "orient": "tall"
+    },
+    {
+      "id": "mixmere",
+      "name": "Mixmere",
+      "kind": "game",
+      "line": "Pour paint until you hit the colour.",
+      "text": "You get a target colour and a few paints. Pour, blend and match it in as few moves as you can.",
+      "points": [
+        "300 puzzles",
+        "A daily mix shared by all players",
+        "Colour-blind assist",
+        "No timer"
+      ],
+      "colors": {
+        "bg": "#f3e4dc",
+        "ink": "#2a1a1c",
+        "btn": "#1f4aa0",
+        "btnInk": "#ffffff"
+      },
+      "icon": "/icons/mixmere.png",
+      "links": {
+        "privacy": "/mixmere/privacy.html",
+        "terms": "/mixmere/terms.html",
+        "support": "/mixmere/support.html"
+      },
+      "soon": [
+        "android",
+        "windows",
+        "ios"
+      ],
+      "orient": "tall"
+    },
+    {
+      "id": "wordloom",
+      "name": "Wordloom",
+      "kind": "game",
+      "line": "Swipe letters and weave a tapestry.",
+      "text": "A crossword you fill by swiping letters. Each level weaves one band of a tapestry from Kyoto, Marrakech, Lisbon and nine more cities.",
+      "points": [
+        "180 levels",
+        "12 tapestries",
+        "A daily weave and a word of the day",
+        "Works offline"
+      ],
+      "colors": {
+        "bg": "#7c2350",
+        "ink": "#fff0e2",
+        "btn": "#f3c76a",
+        "btnInk": "#2c1303"
+      },
+      "icon": "/icons/wordloom.png",
+      "links": {
+        "privacy": "/wordloom/privacy.html",
+        "terms": "/wordloom/terms.html"
+      },
+      "soon": [
+        "android",
+        "windows",
+        "ios"
+      ],
+      "orient": "tall"
+    },
+    {
+      "id": "castaway_isles",
+      "name": "Castaway Isles",
+      "kind": "game",
+      "line": "Build a pixel-art city on your own island.",
+      "text": "Draw roads, paint zones and connect power and water. Cottages grow into towers when the city works.",
+      "points": [
+        "Homes, shops, offices and industry",
+        "Power, water and a view under the ground",
+        "Reclaim land from the sea",
+        "No build timers"
+      ],
+      "colors": {
+        "bg": "#1b7fb8",
+        "ink": "#ffffff",
+        "btn": "#ffe07a",
+        "btnInk": "#2b2000"
+      },
+      "icon": "/icons/castaway_isles.png",
+      "links": {
+        "privacy": "/castaway-isles-privacy/privacy.html",
+        "terms": "/castaway-isles-privacy/terms.html"
+      },
+      "soon": [
+        "android"
+      ],
+      "orient": "tall"
+    },
+    {
+      "id": "fastwell",
+      "name": "Fastwell",
+      "kind": "tool",
+      "line": "A calm fasting timer.",
+      "text": "Start a fast, see which stage you are in and keep a short journal. Water and weight are in the same place.",
+      "points": [
+        "Plans from 13 to 36 hours",
+        "Water, weight and journal",
+        "Entries stay on your phone",
+        "Not medical advice"
+      ],
+      "colors": {
+        "bg": "#0e4a4c",
+        "ink": "#effaf5",
+        "btn": "#f4b65a",
+        "btnInk": "#2a1802"
+      },
+      "icon": "/icons/fastwell.png",
+      "links": {
+        "privacy": "/fastwell/privacy.html",
+        "terms": "/fastwell/terms.html"
+      },
+      "soon": [
+        "android",
+        "windows",
+        "ios"
+      ],
+      "orient": "tall"
+    },
+    {
+      "id": "tillwise",
+      "name": "Tillwise",
+      "kind": "tool",
+      "line": "Scan a receipt, find it again when you need it.",
+      "text": "Tillwise reads receipts on your phone and sorts them by month, shop and project. It reminds you before a return or warranty ends.",
+      "points": [
+        "Text is read on the device",
+        "VAT, returns and warranties",
+        "Reports as PDF or CSV",
+        "No account"
+      ],
+      "colors": {
+        "bg": "#c2441c",
+        "ink": "#fff6ea",
+        "btn": "#fff6ea",
+        "btnInk": "#7a240a"
+      },
+      "icon": "/icons/tillwise.png",
+      "links": {
+        "privacy": "/tillwise/privacy.html",
+        "terms": "/tillwise/terms.html",
+        "support": "/tillwise/support.html"
+      },
+      "soon": [
+        "android",
+        "windows",
+        "ios"
+      ],
+      "orient": "tall"
+    },
+    {
+      "id": "stridemap",
+      "name": "Stridemap",
+      "kind": "tool",
+      "line": "Your daily steps, along a famous route.",
+      "text": "Pick a route such as the Camino Francés. Every step you take moves you along it, and each stop gives you a postcard.",
+      "points": [
+        "12 routes",
+        "Illustrated postcards",
+        "A certificate at the end",
+        "Uses the steps your phone already counts"
+      ],
+      "colors": {
+        "bg": "#ffe3cd",
+        "ink": "#2b1608",
+        "btn": "#e2571c",
+        "btnInk": "#ffffff"
+      },
+      "icon": "/icons/stridemap.png",
+      "links": {
+        "privacy": "/stridemap/privacy.html",
+        "terms": "/stridemap/terms.html"
+      },
+      "soon": [
+        "android",
+        "ios"
+      ],
+      "orient": "tall"
+    },
+    {
+      "id": "homespun",
+      "name": "Homespun",
+      "kind": "tool",
+      "line": "Widgets you design yourself.",
+      "text": "Photo, quote, countdown, calendar and clock widgets with matching themes for your home screen.",
+      "points": [
+        "Seven kinds of widget",
+        "Matching theme packs",
+        "Your own photos and words",
+        "Home and lock screen on iPhone"
+      ],
+      "colors": {
+        "bg": "#5c7355",
+        "ink": "#fdf8ee",
+        "btn": "#ffd9a8",
+        "btnInk": "#33200a"
+      },
+      "icon": "/icons/homespun.png",
+      "links": {
+        "privacy": "/homespun/privacy.html",
+        "terms": "/homespun/terms.html"
+      },
+      "soon": [
+        "android",
+        "ios"
+      ],
+      "orient": "tall"
+    },
+    {
+      "id": "wherelens",
+      "name": "Wherelens",
+      "kind": "game",
+      "line": "Look around a street, then guess where it is.",
+      "text": "Five real streets a day. Drop a pin on the map and see how close you were.",
+      "points": [
+        "Five rounds, the same for everyone",
+        "Practice packs by region",
+        "A passport of the countries you got right"
+      ],
+      "colors": {
+        "bg": "#1a2550",
+        "ink": "#f4f1e6",
+        "btn": "#e9b949",
+        "btnInk": "#231a02"
+      },
+      "icon": "/icons/wherelens.png",
+      "links": {
+        "privacy": "/wherelens/privacy.html",
+        "terms": "/wherelens/terms.html",
+        "support": "/wherelens/support.html"
+      },
+      "soon": [
+        "ios"
+      ],
+      "orient": "tall"
+    },
+    {
+      "id": "doomscroll",
+      "name": "Doomscroll",
+      "kind": "tool",
+      "line": "Short videos from three sites in one feed.",
+      "text": "TikTok, Instagram Reels and YouTube Shorts in a single feed with the same buttons everywhere. You decide how much of each.",
+      "points": [
+        "A mix you can adjust or reset",
+        "One search for three sites",
+        "Shows how long you watched",
+        "Open source, Android"
+      ],
+      "colors": {
+        "bg": "#c8102e",
+        "ink": "#ffffff",
+        "btn": "#ffffff",
+        "btnInk": "#8d0a1f"
+      },
+      "icon": "/icons/doomscroll.png",
+      "links": {
+        "github": "https://github.com/serdevir91/doomscroll",
+        "privacy": "/doomscroll/privacy.html"
+      },
+      "soon": [],
+      "orient": "tall"
+    },
+    {
+      "id": "tezgah",
+      "name": "TEZGAH",
+      "kind": "work",
+      "line": "Manufacturing macros inside SOLIDWORKS.",
+      "text": "A ribbon tab for sheet metal, profiles, drawings and assemblies, plus a bridge so an AI assistant can work with the open model. Beta.",
+      "points": [
+        "21 macros, most with a dry run",
+        "Batch STEP and DXF export",
+        "Connects to AI assistants over MCP",
+        "Open source"
+      ],
+      "colors": {
+        "bg": "#2b3138",
+        "ink": "#f3f5f7",
+        "btn": "#ffb02e",
+        "btnInk": "#241700"
+      },
+      "icon": "/icons/tezgah.png",
+      "links": {
+        "github": "https://github.com/serdevir91/tezgah"
+      },
+      "soon": [],
+      "orient": "tall"
+    },
+    {
+      "id": "parca_takip_erp",
+      "name": "Parça Takip ERP",
+      "kind": "work",
+      "line": "Factory software that runs on your own server.",
+      "text": "Projects, bills of materials, drawings, purchasing, stock, work orders and finance for a small manufacturer, without a monthly fee.",
+      "points": [
+        "QR labels on every part",
+        "Drawings attached to the part",
+        "Phone app for the shop floor",
+        "Open source, GPL v3"
+      ],
+      "colors": {
+        "bg": "#e8ecef",
+        "ink": "#14202b",
+        "btn": "#14569c",
+        "btnInk": "#ffffff"
+      },
+      "icon": "/icons/parca_takip_erp.png",
+      "links": {
+        "github": "https://github.com/serdevir91/parca-takip-erp"
+      },
+      "soon": [],
+      "orient": "wide"
+    },
+    {
+      "id": "openscad_ai",
+      "name": "OpenSCAD AI",
+      "kind": "work",
+      "line": "Describe a part, get a printable model.",
+      "text": "Type what you need in plain words. OpenSCAD AI writes the code, renders it and lets you change the dimensions.",
+      "points": [
+        "Editable, parametric result",
+        "Works with several AI providers",
+        "Exports for 3D printing",
+        "Open source"
+      ],
+      "colors": {
+        "bg": "#f08a3c",
+        "ink": "#231000",
+        "btn": "#231000",
+        "btnInk": "#ffd9b5"
+      },
+      "icon": "/icons/openscad_ai.png",
+      "links": {
+        "github": "https://github.com/serdevir91/openscad-ai",
+        "web": "/openscad-ai/"
+      },
+      "soon": [],
+      "orient": "tall"
+    },
+    {
+      "id": "stokapp",
+      "name": "Stokapp",
+      "kind": "work",
+      "line": "Stock and sales for a small shop.",
+      "text": "Keep products, stock levels and sales in one place, with barcodes and simple reports.",
+      "points": [
+        "Barcode support",
+        "Income and stock reports",
+        "Runs in the browser or as a desktop app",
+        "Open source"
+      ],
+      "colors": {
+        "bg": "#0d8a5b",
+        "ink": "#ffffff",
+        "btn": "#d7ffe9",
+        "btnInk": "#033a25"
+      },
+      "icon": "/icons/stokapp.png",
+      "links": {
+        "github": "https://github.com/serdevir91/Stokapp",
+        "web": "/Stokapp/"
+      },
+      "soon": [],
+      "orient": "tall"
     }
   ]
 }

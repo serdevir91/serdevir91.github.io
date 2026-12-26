@@ -1,166 +1,206 @@
 #!/usr/bin/env python3
-"""Build index.html from data/apps.json.
+"""Build index.html, apps/<id>/index.html and sitemap.xml from data/apps.json.
 
-Edit data/apps.json (apps, links, privacy pages), then run:
-
-    python3 tools/build.py
-
-To open an app's public TestFlight beta, set "testflightLive": true on it.
-Until then the card shows "iOS soon" and no link, because Apple's join page
-says "Not Found" until a build passes beta review.
+Edit data/apps.json, refresh pictures with tools/make_shots.py, then run: python3 tools/build.py
+`links` holds only pages that are live. `soon` lists platforms that are still in work.
 """
+import hashlib
 import html
 import json
 from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA = json.loads((ROOT / 'data' / 'apps.json').read_text())
-
-PLATFORM = {
-    'android': ('fa-brands fa-android', 'Android'),
-    'ios': ('fa-brands fa-apple', 'iOS'),
-    'windows': ('fa-brands fa-windows', 'Windows'),
-    'web': ('fa-solid fa-globe', 'Web'),
-}
-
-
-def e(text):
-    return html.escape(str(text), quote=True)
+D = json.loads((ROOT / 'data/apps.json').read_text())
+APPS = D['apps']
+SITE = 'https://serdevir91.github.io'
+FIRST = 'supzip'
+e = lambda t: html.escape(str(t), quote=True)
+ver = lambda f: f'/assets/{f}?v=' + hashlib.md5((ROOT / 'assets' / f).read_bytes()).hexdigest()[:8]
+STORE = {'play': 'Google Play', 'msstore': 'Microsoft Store', 'web': 'Open in browser', 'github': 'Source on GitHub'}
+SOON = {'android': 'Android', 'windows': 'Windows', 'ios': 'iPhone'}
 
 
-def ext(url):
-    return ' target="_blank" rel="noopener"' if url.startswith('http') else ''
+def shots(a):
+    return sorted((ROOT / 'shots' / a['id']).glob('*.webp')) if (ROOT / 'shots' / a['id']).exists() else []
 
 
-def short_name(name):
-    return name.split(':')[0].split(' - ')[0].strip()
+def picture(a):
+    s = shots(a)
+    return (f'/shots/{a["id"]}/{s[0].name}', a['orient']) if s else (a['icon'], 'bare')
 
 
-def icon(app, cls='app-icon', size=60):
-    if app.get('icon'):
-        return f'<img class="{cls}" src="{e(app["icon"])}" alt="" width="{size}" height="{size}" loading="lazy" />'
-    letter = e(short_name(app['name'])[:1])
-    return f'<span class="{cls} app-icon-letter" style="width:{size}px;height:{size}px" aria-hidden="true">{letter}</span>'
+def join(items):
+    return items[0] if len(items) == 1 else ', '.join(items[:-1]) + ' and ' + items[-1]
 
 
-def actions(app):
-    links = app['links']
-    out = []
-    if links.get('play'):
-        out.append(f'<a class="btn-store play" href="{e(links["play"])}"{ext(links["play"])}>'
-                   '<i class="fa-brands fa-google-play"></i> Google Play</a>')
-    if links.get('msstore'):
-        out.append(f'<a class="btn-store ms" href="{e(links["msstore"])}"{ext(links["msstore"])}>'
-                   '<i class="fa-brands fa-microsoft"></i> Microsoft Store</a>')
-    if links.get('testflight'):
-        if app.get('testflightLive'):
-            out.append(f'<a class="btn-store tf" href="{e(links["testflight"])}" target="_blank" rel="noopener">'
-                       '<i class="fa-brands fa-apple"></i> TestFlight beta</a>')
-        else:
-            out.append('<span class="btn-store soon" title="The iOS version is in review. A public beta link will appear here.">'
-                       '<i class="fa-brands fa-apple"></i> iOS · soon</span>')
-    if links.get('web'):
-        out.append(f'<a class="btn-store web" href="{e(links["web"])}"{ext(links["web"])}>'
-                   '<i class="fa-solid fa-arrow-up-right-from-square"></i> Open</a>')
-    if links.get('github'):
-        out.append(f'<a class="btn-store gh" href="{e(links["github"])}" target="_blank" rel="noopener">'
-                   '<i class="fa-brands fa-github"></i> Source</a>')
-    small = []
-    if links.get('details'):
-        small.append(f'<a href="{e(links["details"])}">Details</a>')
-    if links.get('privacy'):
-        small.append(f'<a href="{e(links["privacy"])}">Privacy</a>')
-    if links.get('terms'):
-        small.append(f'<a href="{e(links["terms"])}">Terms</a>')
-    if links.get('support'):
-        small.append(f'<a href="{e(links["support"])}">Support</a>')
-    return '\n'.join(out), ' · '.join(small)
+def soon(a, cls='soon'):
+    return f'<p class="{cls}">In progress for {join([SOON[x] for x in a["soon"]])}.</p>' if a['soon'] else ''
 
 
-def card(app):
-    stores, small = actions(app)
-    plats = ''.join(f'<span class="plat" title="{PLATFORM[p][1]}"><i class="{PLATFORM[p][0]}"></i> {PLATFORM[p][1]}</span>'
-                    for p in app['platforms'])
-    hl = ''.join(f'<li>{e(h)}</li>' for h in app['highlights'])
-    tags = ' '.join(app['tags'])
-    search = e(' '.join([app['name'], app['category'], app['description'], tags, *app['highlights']]).lower())
-    filters = ' '.join([app['type'], *app['platforms']])
-    return f'''
-      <article class="app" data-filter="{filters}" data-search="{search}">
-        <div class="app-head">
-          {icon(app)}
-          <div class="app-title">
-            <h3>{e(app["name"])}</h3>
-            <p class="app-cat">{e(app["category"])}</p>
-          </div>
-        </div>
-        <div class="plats">{plats}</div>
-        <p class="app-desc">{e(app["description"])}</p>
-        <ul class="app-hl">{hl}</ul>
-        <div class="app-actions">
-          {stores}
-        </div>
-        {f'<p class="app-small">{small}</p>' if small else ''}
-      </article>'''
+def buttons(a, page=False):
+    out, first = [], True
+    for k, label in STORE.items():
+        if k in a['links']:
+            text = 'Get it from ' + label if k in ('play', 'msstore') else label
+            ext = ' rel="noopener"' if a['links'][k].startswith('http') else ''
+            out.append(f'<a class="btn{"" if first else " line"}" href="{e(a["links"][k])}"{ext}>{text}</a>')
+            first = False
+    if not page:
+        out.append(f'<a class="btn line" href="/apps/{a["id"]}/">More about {e(a["name"])}</a>')
+    return f'<div class="go">{"".join(out)}</div>' if out else ''
 
 
-def legal_row(name, icon_html, privacy, second):
-    return f'''
-        <li class="legal-row">
-          {icon_html}
-          <span class="legal-name">{e(name)}</span>
-          <span class="legal-links"><a href="{e(privacy)}">Privacy</a>{second}</span>
-        </li>'''
+def css(a):
+    c = a['colors']
+    return {'--bg': c['bg'], '--ink': c['ink'], '--btn': c['btn'], '--btn-ink': c['btnInk']}
 
 
-def legal(apps):
-    rows = []
-    for app in apps:
-        links = app['links']
-        if not links.get('privacy'):
-            continue
-        second = ''
-        if links.get('terms'):
-            second = f'<a href="{e(links["terms"])}">Terms</a>'
-        elif links.get('support'):
-            second = f'<a href="{e(links["support"])}">Support</a>'
-        rows.append(legal_row(short_name(app['name']), icon(app, 'legal-icon', 32), links['privacy'], second))
-    for item in DATA.get('legalOnly', []):
-        rows.append(legal_row(item['name'], f'<img class="legal-icon" src="{e(item["icon"])}" alt="" width="32" height="32" loading="lazy" />',
-                              item['privacy'], f'<a href="{e(item["terms"])}">Terms</a>'))
-    return ''.join(rows)
+def style(a):
+    return ';'.join(f'{k}:{v}' for k, v in css(a).items())
 
 
-def build():
-    apps = DATA['apps']
-    count = len(apps)
-    on_play = sum(1 for a in apps if a['links'].get('play'))
-    on_ms = sum(1 for a in apps if a['links'].get('msstore'))
-    on_ios = sum(1 for a in apps if 'ios' in a['platforms'])
-    games = sum(1 for a in apps if a['type'] == 'game')
-    filters = [
-        ('all', 'All', count), ('game', 'Games', games), ('tool', 'Tools', count - games),
-        ('android', 'Android', sum(1 for a in apps if 'android' in a['platforms'])),
-        ('ios', 'iOS', on_ios),
-        ('windows', 'Windows', sum(1 for a in apps if 'windows' in a['platforms'])),
-        ('web', 'Web', sum(1 for a in apps if 'web' in a['platforms'])),
-    ]
-    pills = ''.join(f'<button class="pill{" active" if k == "all" else ""}" data-key="{k}" aria-pressed="{"true" if k == "all" else "false"}">'
-                    f'{label} <span>{n}</span></button>' for k, label, n in filters)
-    cards = ''.join(card(a) for a in apps)
-    page = (ROOT / 'tools' / 'template.html').read_text()
-    for key, value in {
-        '{{COUNT}}': str(count), '{{ON_PLAY}}': str(on_play), '{{ON_MS}}': str(on_ms), '{{ON_IOS}}': str(on_ios),
-        '{{PILLS}}': pills, '{{CARDS}}': cards, '{{LEGAL}}': legal(apps), '{{YEAR}}': str(date.today().year),
-        '{{EMAIL}}': e(DATA['email']), '{{PLAY_DEV}}': e(DATA['playDeveloper']), '{{GITHUB}}': e(DATA['github']),
-        '{{PORTFOLIO}}': e(DATA['portfolio']),
-    }.items():
-        page = page.replace(key, value)
-    assert '{{' not in page, page[page.index('{{'):page.index('{{') + 40]
-    (ROOT / 'index.html').write_text(page)
-    print(f'index.html: {count} apps')
+def about(a):
+    return f'<h2>{e(a["name"])}</h2><p>{e(a["line"])}</p>{buttons(a)}{soon(a)}'
+
+
+def head(title, desc, path, color, image):
+    return f'''<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)}</title>
+<meta name="description" content="{e(desc)}">
+<meta name="theme-color" content="{color}">
+<link rel="canonical" href="{SITE}{path}">
+<meta property="og:title" content="{e(title)}">
+<meta property="og:description" content="{e(desc)}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{SITE}{path}">
+<meta property="og:image" content="{SITE}{image}">
+<link rel="icon" href="/icons/studio.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{ver('site.css')}">'''
+
+
+def top():
+    return ('<header class="top wrap"><a class="brand" href="/">Erdevir Labs</a><nav aria-label="Main">'
+            '<a href="/#apps">All apps</a><a href="/#studio">Studio</a><a href="/#contact">Contact</a></nav></header>')
+
+
+def foot():
+    lo = ''.join(f'<span>{e(x["name"])}: <a href="{e(x["privacy"])}">privacy</a>, <a href="{e(x["terms"])}">terms</a></span>' for x in D['legalOnly'])
+    return (f'<footer class="foot wrap"><span>© {date.today().year} Erdevir Labs</span>'
+            f'<a href="{e(D["playDeveloper"])}">Google Play page</a><a href="{e(D["github"])}">GitHub</a>{lo}</footer>')
+
+
+def row(a):
+    f = [a['kind']] + [p for p, k in (('android', 'play'), ('windows', 'msstore'), ('open', 'github')) if k in a['links']]
+    if a['id'] in ('tezgah', 'parca_takip_erp', 'openscad_ai', 'stokapp') and 'windows' not in f: f.append('windows')
+    if a['id'] == 'doomscroll': f.append('android')
+    get = ''.join(f'<a href="{e(a["links"][k])}">{v.replace("Source on ", "").replace("Open in browser", "Browser")}</a>' for k, v in STORE.items() if k in a['links'])
+    get = get or f'<span>In progress for {join([SOON[x] for x in a["soon"]])}</span>'
+    fine = ''.join(f'<a href="{e(a["links"][k])}">{k.capitalize()}</a>' for k in ('privacy', 'terms', 'support') if k in a['links'])
+    return (f'<li class="row" data-f="{" ".join(f)}"><img src="{a["icon"]}" alt="" width="56" height="56" loading="lazy">'
+            f'<div><h3><a href="/apps/{a["id"]}/">{e(a["name"])}</a></h3><p>{e(a["line"])}</p></div>'
+            f'<div class="get">{get}</div><div class="fine">{fine}</div></li>')
+
+
+def index():
+    first = next(a for a in APPS if a['id'] == FIRST)
+    pic, orient = picture(first)
+    names = ''.join(f'<li><a href="/apps/{a["id"]}/"{" aria-current=true" if a is first else ""}>{e(a["name"]).replace(" ", "&nbsp;") if len(a["name"]) < 16 else e(a["name"])}</a></li>' for a in APPS)
+    data = [dict(id=a['id'], c=css(a), s=picture(a)[0], o=picture(a)[1], alt=f'{a["name"]} on screen') for a in APPS]
+    temps = ''.join(f'<template id="t-{a["id"]}">{about(a)}</template>' for a in APPS)
+    filt = [('all', 'Everything'), ('game', 'Games'), ('tool', 'Everyday tools'), ('work', 'Work and making'), ('android', 'Android'), ('windows', 'Windows'), ('open', 'Open source')]
+    fb = ''.join(f'<button type="button" data-k="{k}" aria-pressed="{str(k == "all").lower()}">{v}</button>' for k, v in filt)
+    desc = 'Games and everyday tools for phone and PC, made by Erdevir Labs. See each app, get it from Google Play or the Microsoft Store, and read its privacy policy.'
+    ld = json.dumps({'@context': 'https://schema.org', '@type': 'Organization', 'name': D['studio'], 'url': SITE, 'email': D['email'], 'sameAs': [D['github'], D['playDeveloper']]})
+    return f'''{head('Erdevir Labs: games and tools for phone and PC', desc, '/', first['colors']['bg'], '/icons/supzip.png')}
+<script type="application/ld+json">{ld}</script>
+</head>
+<body>
+<a class="skip" href="#apps">Skip to all apps</a>
+<div class="stage" style="{style(first)}">
+{top()}
+<main class="pick wrap">
+<div>
+<h1 class="intro">Erdevir Labs makes games and everyday tools for phone and PC. These are all of them.</h1>
+<ul class="names">{names}</ul>
+</div>
+<div class="show"><div class="card {orient}"><div class="screen"><img src="{pic}" alt="{e(first['name'])} on screen"></div><div class="about" aria-live="polite">{about(first)}</div></div></div>
+</main>
+</div>
+<section class="list wrap" id="apps">
+<h2 class="big">Find an app</h2>
+<div class="filter" role="group" aria-label="Show">{fb}</div>
+<p id="count" class="skip" role="status"></p>
+<ul class="rows">{''.join(row(a) for a in APPS)}</ul>
+</section>
+<section class="who" id="studio">
+<div class="wrap">
+<div class="text">
+<h2 class="big">One engineer, one workbench</h2>
+<p>Erdevir Labs is Soner Erdevir, a mechanical design engineer in Türkiye. The factory tools on this page started at work. The games and phone apps started at home.</p>
+<p>Most apps are free. Some show ads or sell an upgrade, and the store page always says which. Ferrow, Yansi and the work tools are open source.</p>
+<p>Apps keep your data on your own device wherever they can. Each app has its own privacy policy that names every service it uses.</p>
+<p><a href="{e(D['portfolio'])}">Soner’s portfolio and CV</a></p>
+</div>
+<div class="text" id="contact">
+<h2 class="big">Write to us</h2>
+<p>Found a bug, lost a purchase or have an idea? Name the app and your device, and you get an answer from the person who wrote it.</p>
+<a class="mail" href="mailto:{D['email']}">{D['email']}</a>
+</div>
+</div>
+</section>
+{foot()}
+<script type="application/json" id="apps-data">{json.dumps(data, ensure_ascii=False)}</script>
+{temps}
+<script src="{ver('site.js')}" defer></script>
+</body>
+</html>
+'''.replace('id="apps-data"', 'id="appdata"')
+
+
+def page(a):
+    pic, orient = picture(a)
+    s = shots(a)
+    strip = ''.join(f'<img src="/shots/{a["id"]}/{x.name}" alt="{e(a["name"])} screenshot {i}" loading="lazy">' for i, x in enumerate(s, 1))
+    legal = ''.join(f'<a href="{e(a["links"][k])}">{v}</a>' for k, v in (('privacy', 'Privacy policy'), ('terms', 'Terms'), ('support', 'Support')) if k in a['links'])
+    c = a['colors']
+    osn = ', '.join([n for n, k in (('Android', 'play'), ('Windows', 'msstore')) if k in a['links']] or [SOON[x] for x in a['soon']] or ['Windows'])
+    ld = json.dumps({'@context': 'https://schema.org', '@type': 'SoftwareApplication', 'name': a['name'], 'description': a['text'], 'operatingSystem': osn,
+                     'applicationCategory': {'game': 'GameApplication', 'tool': 'UtilitiesApplication', 'work': 'BusinessApplication'}[a['kind']],
+                     'image': SITE + a['icon'], 'author': {'@type': 'Organization', 'name': D['studio']}}, ensure_ascii=False)
+    return f'''{head(f'{a["name"]} by Erdevir Labs', a['line'] + ' ' + a['text'], f'/apps/{a["id"]}/', c['bg'], a['icon'])}
+<script type="application/ld+json">{ld}</script>
+</head>
+<body>
+<div class="stage" style="{style(a)}">
+{top()}
+<main class="lead wrap {orient}">
+<div><img class="ico" src="{a['icon']}" alt="" width="88" height="88">
+<h1>{e(a['name'])}</h1><p class="line">{e(a['line'])}</p>{buttons(a, True)}{soon(a)}</div>
+{f'<div class="{orient}"><div class="screen"><img src="{pic}" alt="{e(a["name"])} on screen"></div></div>' if s else ''}
+</main>
+</div>
+<section class="facts wrap"><p class="txt">{e(a['text'])}</p><ul>{''.join(f'<li>{e(p)}</li>' for p in a['points'])}</ul></section>
+{f'<div class="strip {"w" if orient == "wide" else ""}" tabindex="0" role="region" aria-label="Screenshots">{strip}</div>' if len(s) > 1 else ''}
+<div class="more wrap">{legal}<a href="mailto:{D['email']}?subject={e(a['name'].replace(' ', '%20'))}">Ask about {e(a['name'])}</a><a href="/#apps">All apps</a></div>
+{foot()}
+</body>
+</html>
+'''
 
 
 if __name__ == '__main__':
-    build()
+    (ROOT / 'index.html').write_text(index())
+    for a in APPS:
+        p = ROOT / 'apps' / a['id'] / 'index.html'
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(page(a))
+    urls = ['/'] + [f'/apps/{a["id"]}/' for a in APPS]
+    (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                                      + ''.join(f'<url><loc>{SITE}{u}</loc></url>\n' for u in urls) + '</urlset>\n')
+    print(len(APPS), 'apps')
