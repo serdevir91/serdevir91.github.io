@@ -4,6 +4,17 @@
   "playDeveloper": "https://play.google.com/store/apps/dev?id=6728487283410636967",
   "github": "https://github.com/serdevir91",
   "portfolio": "/soner-portfolio/",
+  "texts": {
+    "intro": "Erdevir Labs makes games and everyday tools for phone and PC. These are all of them.",
+    "studioTitle": "One engineer, one workbench",
+    "studio": [
+      "Erdevir Labs is Soner Erdevir, a mechanical design engineer in Türkiye. The factory tools on this page started at work. The games and phone apps started at home.",
+      "Most apps are free. Some show ads or sell an upgrade, and the store page always says which. Ferrow, Yansi and the work tools are open source.",
+      "Apps keep your data on your own device wherever they can. Each app has its own privacy policy that names every service it uses."
+    ],
+    "contactTitle": "Write to us",
+    "contact": "Found a bug, lost a purchase or have an idea? Name the app and your device, and you get an answer from the person who wrote it."
+  },
   "legalOnly": [
     {
       "name": "Chronicle Lens",

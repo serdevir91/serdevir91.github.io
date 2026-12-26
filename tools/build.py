@@ -13,8 +13,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 D = json.loads((ROOT / 'data/apps.json').read_text())
 APPS = D['apps']
-SITE = 'https://serdevir91.github.io'
-FIRST = 'supzip'
+SITE = 'https://erdevirlabs.com'
+T = D['texts']
 e = lambda t: html.escape(str(t), quote=True)
 ver = lambda f: f'/assets/{f}?v=' + hashlib.md5((ROOT / 'assets' / f).read_bytes()).hexdigest()[:8]
 STORE = {'play': 'Google Play', 'msstore': 'Microsoft Store', 'web': 'Open in browser', 'github': 'Source on GitHub'}
@@ -100,7 +100,7 @@ def row(a):
     if a['id'] in ('tezgah', 'parca_takip_erp', 'openscad_ai', 'stokapp') and 'windows' not in f: f.append('windows')
     if a['id'] == 'doomscroll': f.append('android')
     get = ''.join(f'<a href="{e(a["links"][k])}">{v.replace("Source on ", "").replace("Open in browser", "Browser")}</a>' for k, v in STORE.items() if k in a['links'])
-    get = get or f'<span>In progress for {join([SOON[x] for x in a["soon"]])}</span>'
+    get = get or (f'<span>In progress for {join([SOON[x] for x in a["soon"]])}</span>' if a['soon'] else '')
     fine = ''.join(f'<a href="{e(a["links"][k])}">{k.capitalize()}</a>' for k in ('privacy', 'terms', 'support') if k in a['links'])
     return (f'<li class="row" data-f="{" ".join(f)}"><img src="{a["icon"]}" alt="" width="56" height="56" loading="lazy">'
             f'<div><h3><a href="/apps/{a["id"]}/">{e(a["name"])}</a></h3><p>{e(a["line"])}</p></div>'
@@ -108,7 +108,7 @@ def row(a):
 
 
 def index():
-    first = next(a for a in APPS if a['id'] == FIRST)
+    first = next((a for a in APPS if a['id'] == 'supzip'), APPS[0])
     pic, orient = picture(first)
     names = ''.join(f'<li><a href="/apps/{a["id"]}/"{" aria-current=true" if a is first else ""}>{e(a["name"]).replace(" ", "&nbsp;") if len(a["name"]) < 16 else e(a["name"])}</a></li>' for a in APPS)
     data = [dict(id=a['id'], c=css(a), s=picture(a)[0], o=picture(a)[1], alt=f'{a["name"]} on screen') for a in APPS]
@@ -126,7 +126,7 @@ def index():
 {top()}
 <main class="pick wrap">
 <div>
-<h1 class="intro">Erdevir Labs makes games and everyday tools for phone and PC. These are all of them.</h1>
+<h1 class="intro">{e(T["intro"])}</h1>
 <ul class="names">{names}</ul>
 </div>
 <div class="show"><div class="card {orient}"><div class="screen"><img src="{pic}" alt="{e(first['name'])} on screen"></div><div class="about" aria-live="polite">{about(first)}</div></div></div>
@@ -141,15 +141,13 @@ def index():
 <section class="who" id="studio">
 <div class="wrap">
 <div class="text">
-<h2 class="big">One engineer, one workbench</h2>
-<p>Erdevir Labs is Soner Erdevir, a mechanical design engineer in Türkiye. The factory tools on this page started at work. The games and phone apps started at home.</p>
-<p>Most apps are free. Some show ads or sell an upgrade, and the store page always says which. Ferrow, Yansi and the work tools are open source.</p>
-<p>Apps keep your data on your own device wherever they can. Each app has its own privacy policy that names every service it uses.</p>
+<h2 class="big">{e(T["studioTitle"])}</h2>
+{chr(10).join("<p>" + e(p) + "</p>" for p in T["studio"])}
 <p><a href="{e(D['portfolio'])}">Soner’s portfolio and CV</a></p>
 </div>
 <div class="text" id="contact">
-<h2 class="big">Write to us</h2>
-<p>Found a bug, lost a purchase or have an idea? Name the app and your device, and you get an answer from the person who wrote it.</p>
+<h2 class="big">{e(T["contactTitle"])}</h2>
+<p>{e(T["contact"])}</p>
 <a class="mail" href="mailto:{D['email']}">{D['email']}</a>
 </div>
 </div>
