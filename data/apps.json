@@ -169,14 +169,14 @@
       "category": "Archive & File Explorer",
       "type": "tool",
       "icon": "/icons/supzip.png",
-      "description": "Fast, lightweight file manager and multi-format archive extractor. Unpack ZIP, RAR, 7Z, TAR, GZ in seconds; create password-protected encrypted archives with multi-core acceleration.",
+      "description": "Opens, makes and tidies up archives. Version 2.0 has a new engine written in Rust, a new phone app and a PC app with tabs and two panes.",
       "highlights": [
-        "Extract ZIP, RAR, 7Z, TAR, GZ, and BZ2 archives",
-        "Encrypted password protection & multi-core compression",
-        "Storage visualizer & clean Material You Amoled dark UI"
+        "Opens ZIP, 7z, RAR, TAR, GZ, BZ2, XZ and ZST archives",
+        "AES-256 passwords for ZIP and 7z",
+        "Space map, clean up and light, dark or black theme"
       ],
       "tags": [
-        "Flutter",
+        "Rust",
         "ZIP & RAR"
       ],
       "platforms": [
