@@ -107,21 +107,25 @@
     <header>
         <h1>Ezan Vakti Premium</h1>
         <div class="badge">Gizlilik Politikası / Privacy Policy</div>
-        <p style="margin-top: 10px; font-size: 13px; color: var(--text-muted);">Son Güncelleme: 7 Ağustos 2026</p>
+        <p style="margin-top: 10px; font-size: 13px; color: var(--text-muted);">Son Güncelleme: 26 Aralık 2026</p>
     </header>
 
     <div class="highlight-box">
-        <strong>Özet (Summary):</strong> Ezan Vakti Premium uygulaması kişisel verilerinizi toplamaz, satmaz veya sunuculara aktarmaz. Konum ve sensör verileriniz sadece cihazınızda yerel olarak ezan vakitlerini ve kıble açısını hesaplamak için kullanılır.
+        <strong>Özet (Summary):</strong> Ezan Vakti Premium hesap istemez ve verilerinizi toplayan bir sunucumuz yoktur. Uygulama; vakitler, harita, Kur'an içeriği ve reklamlar için birkaç çevrimiçi servis kullanır. Hepsi aşağıda yazılıdır.
     </div>
 
     <h2>1. Veri Toplama ve Kullanımı</h2>
     <p>Ezan Vakti Premium ("Uygulama"), kullanıcıların gizliliğine son derece önem verir. Uygulamamızın sunduğu temel hizmetleri sağlamak amacıyla kullanılan veri türleri aşağıda açıklanmıştır:</p>
 
     <h3>a. Konum Verileri (Location Data)</h3>
-    <p>Uygulama, tam ve doğru Ezan Vakitlerini (İmsak, Öğle, İkindi, Akşam, Yatsı) hesaplamak ve Kâbe'ye (Mekke) olan hassas Kıble yönünü belirlemek için cihazınızın ön plan konumuna (GPS ve Ağ) erişim izni isteyebilir.</p>
+    <p>Uygulama, tam ve doğru Ezan Vakitlerini (İmsak, Öğle, İkindi, Akşam, Yatsı) hesaplamak ve Kâbe'ye (Mekke) olan Kıble yönünü ve yakındaki camileri bulmak için cihazınızın ön plan konumuna (GPS ve Ağ) erişim izni isteyebilir.</p>
     <ul>
-        <li>Konum verileri <strong>sadece cihazınızda anlık matematiksel hesaplamalar</strong> için işlenir.</li>
-        <li>Konum bilgileriniz <strong>hiçbir şekilde harici bir sunucuya gönderilmez, kaydedilmez, takip edilmez veya üçüncü taraflarla paylaşılmaz.</strong></li>
+      <li><strong>Cihazınızda:</strong> namaz vakitleri, kıble yönü ve yakın cami listesi cihazınızda hesaplanır. Cami listesi uygulamanın içindedir.</li>
+      <li><strong>Vakit doğrulama:</strong> internet varken Uygulama, bulunduğunuz yerin vakitlerini almak için koordinatlarınızı AlAdhan servisine (<code>api.aladhan.com</code>) gönderir.</li>
+      <li><strong>Yer adı:</strong> şehir veya ilçe adını göstermek için koordinatlarınız OpenStreetMap Nominatim servisine (<code>nominatim.openstreetmap.org</code>) gönderilir.</li>
+      <li><strong>Cami haritası:</strong> harita görüntüleri OpenStreetMap'ten (<code>tile.openstreetmap.org</code>) gelir. Bu sunucular IP adresinizi ve baktığınız harita bölgesini görür.</li>
+      <li><strong>Yol tarifi:</strong> Yol tarifi'ne dokunduğunuzda harita uygulamanız caminin konumuyla açılır.</li>
+      <li>Konumunuzu alan veya saklayan bir sunucumuz yoktur. Konum iznini vermeyebilir veya sistem ayarlarından istediğiniz an kaldırabilirsiniz.</li>
     </ul>
 
     <h3>b. Manyetometre ve Pusula Sensör Verileri</h3>
@@ -134,13 +138,14 @@
     <p>Ezan vakti geldiğinde uyarı ve ezan sesi verebilmek amacıyla yerel bildirim izni kullanılır. Bu bildirimler cihaz içerisinde zamanlanır, internet ortamına veya harici sunuculara bağımlı değildir. Kullanıcı istediği zaman Ayarlar ekranından ezan bildirimlerini kapatabilir.</p>
 
     <h2>3. Üçüncü Taraf Servisler</h2>
-    <p>Uygulamamız Kur'an-ı Kerim metinleri ve meallerini getirmek için kamuya açık güvenilir API servislerinden (AlQuran Cloud API, Fawaz Ahmed Quran CDN) yararlanabilir. Bu servislerle yapılan veri alışverişlerinde hiçbir kişisel kullanıcı bilgisi veya cihaz kimliği (ID) aktarılmaz.</p>
+    <p>Kur'an metni, meal, tefsir ve ses kayıtları AlQuran Cloud, QuranEnc, jsDelivr, Islamic Network ve EveryAyah servislerinden indirilir. Bu servisler IP adresinizi ve açtığınız sayfayı veya ayeti görür. Onlara ad, hesap veya konum göndermeyiz.</p>
+    <p>Ücretsiz sürümde Unity LevelPlay ve Unity Ads reklamları gösterilir. Bu ortaklar reklam göstermek, ölçmek ve sahteciliği önlemek için reklam kimliğini, cihaz ve uygulama bilgisini, IP adresini ve izin verdiyseniz konumu toplayıp paylaşabilir. Ayrıntı: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity gizlilik politikası</a>. Reklam kimliğini cihaz ayarlarından sıfırlayabilir veya silebilirsiniz. Premium reklamları kaldırır.</p>
 
     <h2>4. Çocukların Gizliliği (Children's Privacy)</h2>
     <p>Uygulamamız 13 yaşın altındaki çocukların kişisel bilgilerini bilerek toplamaz veya işlemez. Tüm özellikler her yaş grubundan kullanıcının güvenle ibadet takibi yapabilmesi için tasarlanmıştır.</p>
 
     <h2>5. Veri Güvenliği ve Depolama</h2>
-    <p>Kişisel verileriniz hiçbir uzak sunucuda tutulmadığı için veri sızıntısı veya yetkisiz erişim riski bulunmamaktadır. Tüm tercihleriniz cihazınızın güvenli uygulama depolama alanında tutulmaktadır.</p>
+    <p>Namaz takibi, zikir sayıları, notlar ve tercihleriniz cihazınızın güvenli uygulama depolama alanında tutulmaktadır.</p>
 
     <h2>6. Politikadaki Değişiklikler</h2>
     <p>Bu Gizlilik Politikası zaman zaman güncellenebilir. Herhangi bir değişiklik durumunda güncel metin bu URL üzerinden yayınlanacaktır.</p>

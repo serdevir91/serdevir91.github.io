@@ -107,21 +107,25 @@
     <header>
         <h1>Ezan Vakti Premium</h1>
         <div class="badge">Privacy Policy / Gizlilik Politikası</div>
-        <p style="margin-top: 10px; font-size: 13px; color: var(--text-muted);">Last Updated: August 7, 2026</p>
+        <p style="margin-top: 10px; font-size: 13px; color: var(--text-muted);">Last Updated: December 26, 2026</p>
     </header>
 
     <div class="highlight-box">
-        <strong>Summary:</strong> Ezan Vakti Premium does not collect, sell, or transmit any personal user data to external servers. Your location and sensor data are processed strictly locally on your device to calculate accurate prayer times and Qibla direction.
+        <strong>Summary:</strong> Ezan Vakti Premium needs no account, and we run no server that collects your data. The App uses a few online services for prayer times, maps, Quran content and ads. They are listed below.
     </div>
 
     <h2>1. Data Collection and Usage</h2>
     <p>Ezan Vakti Premium ("the App") respects your privacy. Below is an explanation of data used to deliver core application features:</p>
 
     <h3>a. Location Data</h3>
-    <p>The App requests access to your device's fine/coarse location (GPS/Network) solely to compute accurate Islamic Prayer Times (Fajr, Dhuhr, Asr, Maghrib, Isha) and exact Qibla direction towards Mecca.</p>
+    <p>The App requests access to your device's fine/coarse location (GPS/Network) for prayer times, the Qibla direction and nearby mosques.</p>
     <ul>
-        <li>Location data is processed <strong>locally on your device only</strong>.</li>
-        <li>Location information is <strong>never transmitted to external servers, stored remotely, tracked, or shared with third parties.</strong></li>
+      <li><strong>On your device:</strong> the App calculates prayer times, the Qibla direction and the list of nearby mosques on your device. The mosque list is stored inside the App.</li>
+      <li><strong>Prayer time check:</strong> when you are online, the App sends your coordinates to the AlAdhan API (<code>api.aladhan.com</code>) to get the prayer times for your place.</li>
+      <li><strong>Place name:</strong> the App sends your coordinates to OpenStreetMap Nominatim (<code>nominatim.openstreetmap.org</code>) to show the name of your city or district.</li>
+      <li><strong>Mosque map:</strong> the map pictures come from OpenStreetMap (<code>tile.openstreetmap.org</code>). Its servers see your IP address and the map area you look at.</li>
+      <li><strong>Directions:</strong> when you tap Directions, your maps app opens with the location of the mosque.</li>
+      <li>We do not run a server that receives or stores your location. You can refuse the location permission or remove it at any time in the system settings.</li>
     </ul>
 
     <h3>b. Magnetometer & Compass Sensors</h3>
@@ -134,7 +138,8 @@
     <p>Local notifications are scheduled on-device to trigger Adhan alarms at prayer times. Notifications operate offline and do not rely on remote tracking or external push servers.</p>
 
     <h2>3. Third-Party Services</h2>
-    <p>The App fetches Quran text and translations via public APIs (AlQuran Cloud API, Fawaz Ahmed Quran CDN). No personally identifiable user data is sent with these requests.</p>
+    <p>Quran text, translations, tafsir and recitations are downloaded from AlQuran Cloud, QuranEnc, jsDelivr, Islamic Network and EveryAyah. These services see your IP address and the page or verse you open. We send them no name, account or location.</p>
+    <p>The free version shows ads from Unity LevelPlay and Unity Ads. These partners may collect and share the advertising ID, device and app information, IP address, and location if you allowed it, to show ads, measure them and prevent fraud. See the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity privacy policy</a>. You can reset or delete the advertising ID in your device settings. Premium removes the ads.</p>
 
     <h2>4. Children's Privacy</h2>
     <p>The App does not knowingly collect or solicit personal information from children under 13. All features are designed for safe use by all age groups.</p>

@@ -236,7 +236,7 @@
         <span class="pill"><i class="fa-brands fa-android"></i> Android</span>
         <span class="pill"><i class="fa-solid fa-code"></i> Flutter</span>
         <span class="pill"><i class="fa-solid fa-id-badge"></i> Package: <code>com.erdevirlabs.athan_premium</code></span>
-        <span class="pill"><i class="fa-solid fa-shield-halved"></i> 100% Privacy Focused</span>
+        <span class="pill"><i class="fa-solid fa-shield-halved"></i> No account needed</span>
         <span class="pill"><i class="fa-solid fa-moon"></i> AMOLED Dark Mode</span>
       </div>
 
@@ -260,7 +260,7 @@
     <!-- English Privacy Policy -->
     <section class="card" id="privacy-en">
       <h2><i class="fa-solid fa-globe"></i> Privacy Policy (English)</h2>
-      <p class="text-muted" style="font-size: 13px; color: var(--text-muted); margin-bottom: 16px;">Last Updated: August 2026</p>
+      <p class="text-muted" style="font-size: 13px; color: var(--text-muted); margin-bottom: 16px;">Last Updated: December 26, 2026</p>
 
       <p>
         <strong>Ezan Vakti Premium</strong> ("the App", "we", "our") respects and protects your privacy. This Privacy Policy outlines our strict privacy-first practices and explains how data is handled.
@@ -268,11 +268,15 @@
 
       <h3>1. Location Data</h3>
       <p>
-        The App requests access to your device's location (GPS / Network) solely to calculate accurate Islamic Prayer Times (Fajr, Sunrise, Dhuhr, Asr, Maghrib, Isha) and the exact directional angle to the Kaaba in Mecca for the Qibla Compass.
+        The App requests access to your device's location (GPS / Network) to calculate accurate Islamic Prayer Times (Fajr, Sunrise, Dhuhr, Asr, Maghrib, Isha) and the exact directional angle to the Kaaba in Mecca for the Qibla Compass, and to show nearby mosques.
       </p>
       <ul>
-        <li><strong>On-Device Processing Only:</strong> All astronomical and mathematical calculations are executed entirely on your device.</li>
-        <li><strong>Zero Transmission:</strong> Your location coordinates are <strong>never uploaded, never transmitted to external servers, never shared with third parties, and never stored remotely</strong>.</li>
+        <li><strong>On your device:</strong> the App calculates prayer times, the Qibla direction and the list of nearby mosques on your device. The mosque list is stored inside the App.</li>
+        <li><strong>Prayer time check:</strong> when you are online, the App sends your coordinates to the AlAdhan API (<code>api.aladhan.com</code>) to get the prayer times for your place.</li>
+        <li><strong>Place name:</strong> the App sends your coordinates to OpenStreetMap Nominatim (<code>nominatim.openstreetmap.org</code>) to show the name of your city or district.</li>
+        <li><strong>Mosque map:</strong> the map pictures come from OpenStreetMap (<code>tile.openstreetmap.org</code>). Its servers see your IP address and the map area you look at.</li>
+        <li><strong>Directions:</strong> when you tap Directions, your maps app opens with the location of the mosque.</li>
+        <li>We do not run a server that receives or stores your location. You can refuse the location permission or remove it at any time in the system settings.</li>
       </ul>
 
       <h3>2. Device Sensors (Magnetometer & Accelerometer)</h3>
@@ -292,7 +296,10 @@
 
       <h3>5. Third-Party Services & Advertisements</h3>
       <p>
-        The application may display advertisements served by Google AdMob. AdMob may process anonymous device identifiers and advertising IDs to serve relevant or non-personalized advertisements compliant with Google Play Families and Advertising Policies.
+        The free version shows ads from Unity LevelPlay and Unity Ads. These partners may collect and share the advertising ID, device and app information, IP address, and location if you allowed it, to show ads, measure them and prevent fraud. See the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity privacy policy</a>. You can reset or delete the advertising ID in your device settings. Premium removes the ads.
+      </p>
+      <p>
+        Quran text, translations, tafsir and recitations are downloaded from AlQuran Cloud, QuranEnc, jsDelivr, Islamic Network and EveryAyah. These services see your IP address and the page or verse you open. We send them no name, account or location.
       </p>
 
       <h3>6. Children's Privacy</h3>
@@ -309,7 +316,7 @@
     <!-- Turkish Privacy Policy -->
     <section class="card" id="privacy-tr">
       <h2><i class="fa-solid fa-shield-halved"></i> Gizlilik Politikası (Türkçe)</h2>
-      <p class="text-muted" style="font-size: 13px; color: var(--text-muted); margin-bottom: 16px;">Son Güncelleme: Ağustos 2026</p>
+      <p class="text-muted" style="font-size: 13px; color: var(--text-muted); margin-bottom: 16px;">Son Güncelleme: 26 Aralık 2026</p>
 
       <p>
         <strong>Ezan Vakti Premium</strong> ("Uygulama"), kullanıcılarının gizliliğine ve veri güvenliğine en üst düzeyde önem vermektedir. Bu metin, verilerinizin nasıl işlendiği hakkında bilgi verir.
@@ -317,11 +324,15 @@
 
       <h3>1. Konum Verileri</h3>
       <p>
-        Uygulama, bulunduğunuz konuma ait namaz vakitlerini (İmsak, Güneş, Öğle, İkindi, Akşam, Yatsı) ve Kâbe yönünü (Kıble Açısı) doğru hesaplamak amacıyla konum iznine ihtiyaç duyar.
+        Uygulama, bulunduğunuz konuma ait namaz vakitlerini (İmsak, Güneş, Öğle, İkindi, Akşam, Yatsı) ve Kâbe yönünü (Kıble Açısı) doğru hesaplamak, yakındaki camileri göstermek amacıyla konum iznine ihtiyaç duyar.
       </p>
       <ul>
-        <li><strong>Yalnızca Cihaz İçi İşleme:</strong> Konum veriniz yalnızca cihazınızın işlemcisinde hesaplama amaçlı anlık olarak kullanılır.</li>
-        <li><strong>Hiçbir Sunucuya Aktarılmaz:</strong> Konum bilgileriniz hiçbir harici sunucuya iletilmez, uzakta saklanmaz ve üçüncü taraflarla paylaşılmaz.</li>
+        <li><strong>Cihazınızda:</strong> namaz vakitleri, kıble yönü ve yakın cami listesi cihazınızda hesaplanır. Cami listesi uygulamanın içindedir.</li>
+        <li><strong>Vakit doğrulama:</strong> internet varken Uygulama, bulunduğunuz yerin vakitlerini almak için koordinatlarınızı AlAdhan servisine (<code>api.aladhan.com</code>) gönderir.</li>
+        <li><strong>Yer adı:</strong> şehir veya ilçe adını göstermek için koordinatlarınız OpenStreetMap Nominatim servisine (<code>nominatim.openstreetmap.org</code>) gönderilir.</li>
+        <li><strong>Cami haritası:</strong> harita görüntüleri OpenStreetMap'ten (<code>tile.openstreetmap.org</code>) gelir. Bu sunucular IP adresinizi ve baktığınız harita bölgesini görür.</li>
+        <li><strong>Yol tarifi:</strong> Yol tarifi'ne dokunduğunuzda harita uygulamanız caminin konumuyla açılır.</li>
+        <li>Konumunuzu alan veya saklayan bir sunucumuz yoktur. Konum iznini vermeyebilir veya sistem ayarlarından istediğiniz an kaldırabilirsiniz.</li>
       </ul>
 
       <h3>2. Cihaz Sensörleri</h3>
@@ -341,7 +352,10 @@
 
       <h3>5. Üçüncü Taraf Reklam Hizmetleri</h3>
       <p>
-        Uygulama içerisinde Google AdMob reklam altyapısı kullanılabilir. Google AdMob, reklam sunumu için anonim reklam kimliklerini (Google Reklam Kimliği - AD_ID) standart Google Play politikalarına uygun şekilde işleyebilir.
+        Ücretsiz sürümde Unity LevelPlay ve Unity Ads reklamları gösterilir. Bu ortaklar reklam göstermek, ölçmek ve sahteciliği önlemek için reklam kimliğini, cihaz ve uygulama bilgisini, IP adresini ve izin verdiyseniz konumu toplayıp paylaşabilir. Ayrıntı: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity gizlilik politikası</a>. Reklam kimliğini cihaz ayarlarından sıfırlayabilir veya silebilirsiniz. Premium reklamları kaldırır.
+      </p>
+      <p>
+        Kur'an metni, meal, tefsir ve ses kayıtları AlQuran Cloud, QuranEnc, jsDelivr, Islamic Network ve EveryAyah servislerinden indirilir. Bu servisler IP adresinizi ve açtığınız sayfayı veya ayeti görür. Onlara ad, hesap veya konum göndermeyiz.
       </p>
 
       <div class="contact-box">
