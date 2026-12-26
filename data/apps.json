@@ -117,10 +117,10 @@
       "id": "sneaky_rogue",
       "name": "Snakey Rogue",
       "kind": "game",
-      "line": "Snake, with power-up cards and dungeons.",
-      "text": "The snake game you know, turned into a dungeon run. Each level lets you pick one card, and the cards change how you play.",
+      "line": "Snake, with bosses, power cards and dungeons.",
+      "text": "The snake game you know, turned into a dungeon run. Each level lets you pick one card, and every fifth level a boss waits.",
       "points": [
-        "Four snakes with different strengths",
+        "Four bosses: beetle, golem, mongoose and hydra",
         "15 dungeon maps",
         "A daily run that is the same for everyone",
         "Works offline"
