@@ -1,30 +1,27 @@
-<!doctype html>
-<html lang="tr">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ezan Vakti: Prayer Times Qibla - Privacy Policy & App Info</title>
-  <meta name="description" content="Privacy Policy and details for Ezan Vakti Premium (Prayer Times, Qibla Compass, Holy Quran & Tasbih)." />
-  
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ezan Vakti Premium - Privacy Policy | Erdevir Labs</title>
+  <meta name="description" content="Privacy Policy and Data Protection declaration for Ezan Vakti Premium." />
+  <meta name="theme-color" content="#070b12" />
+
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-  
-  <!-- FontAwesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
   <style>
     :root {
-      --bg: #0b0f17;
-      --card-bg: rgba(17, 24, 39, 0.85);
+      --bg: #070b14;
+      --card-bg: rgba(15, 23, 42, 0.85);
       --card-border: rgba(255, 255, 255, 0.08);
-      --text-main: #f3f4f6;
-      --text-muted: #9ca3af;
-      --accent-emerald: #10b981;
-      --accent-gold: #f59e0b;
-      --accent-blue: #3b82f6;
-      --accent-purple: #8b5cf6;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent: #10b981;
+      --accent-glow: rgba(16, 185, 129, 0.25);
       --radius: 16px;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -32,12 +29,11 @@
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: var(--bg);
       color: var(--text-main);
-      line-height: 1.6;
+      line-height: 1.65;
       min-height: 100vh;
       background-image: 
-        radial-gradient(at 0% 0%, rgba(16, 185, 129, 0.15) 0px, transparent 50%),
-        radial-gradient(at 100% 0%, rgba(245, 158, 11, 0.12) 0px, transparent 50%),
-        radial-gradient(at 50% 100%, rgba(59, 130, 246, 0.08) 0px, transparent 50%);
+        radial-gradient(at 0% 0%, var(--accent-glow) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(59, 130, 246, 0.12) 0px, transparent 50%);
       background-attachment: fixed;
       padding: 30px 16px 60px;
     }
@@ -51,323 +47,168 @@
       align-items: center;
       margin-bottom: 24px;
       padding: 12px 20px;
-      background: rgba(17, 24, 39, 0.6);
+      background: rgba(15, 23, 42, 0.6);
       backdrop-filter: blur(12px);
       border: 1px solid var(--card-border);
       border-radius: 14px;
     }
     .nav-link {
-      color: var(--accent-emerald);
+      color: var(--accent);
       text-decoration: none;
       font-weight: 600;
       font-size: 14px;
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      transition: color 0.2s;
+      transition: opacity 0.2s;
     }
-    .nav-link:hover { color: #34d399; }
+    .nav-link:hover { opacity: 0.8; }
     .card {
       background: var(--card-bg);
       backdrop-filter: blur(16px);
       border: 1px solid var(--card-border);
       border-radius: var(--radius);
-      padding: 28px;
-      margin-bottom: 20px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+      padding: 32px;
+      margin-bottom: 24px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
     }
-    .app-hero {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      margin-bottom: 20px;
-      flex-wrap: wrap;
-    }
-    .app-icon {
-      width: 72px;
-      height: 72px;
-      border-radius: 18px;
-      background: linear-gradient(135deg, #10b981, #047857);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 32px;
-      color: white;
-      box-shadow: 0 8px 24px rgba(16, 185, 129, 0.35);
-      border: 1px solid rgba(255, 255, 255, 0.15);
-    }
-    .app-info h1 {
-      font-size: 26px;
-      font-weight: 800;
-      color: #fff;
-      font-family: 'Space Grotesk', sans-serif;
-    }
-    .app-info p {
-      color: var(--text-muted);
-      font-size: 14px;
-      margin-top: 4px;
-    }
-    .pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin: 16px 0;
-    }
-    .pill {
+    .badge {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid var(--card-border);
+      padding: 6px 14px;
+      border-radius: 9999px;
+      background: var(--accent-glow);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      border: 1px solid rgba(16, 185, 129, 0.3);
+    }
+    h1 {
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+    .subtitle {
       color: var(--text-muted);
-      font-size: 13px;
-    }
-    .pill code {
-      color: #34d399;
-      font-family: monospace;
-    }
-    .btn-row {
-      display: flex;
-      gap: 12px;
-      margin-top: 18px;
-      flex-wrap: wrap;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 12px 20px;
-      border-radius: 12px;
       font-size: 14px;
-      font-weight: 600;
-      text-decoration: none;
-      transition: all 0.2s ease;
-    }
-    .btn-primary {
-      background: linear-gradient(135deg, var(--accent-emerald), #059669);
-      color: white;
-      box-shadow: 0 4px 16px rgba(16, 185, 129, 0.3);
-    }
-    .btn-primary:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 6px 20px rgba(16, 185, 129, 0.45);
-    }
-    .btn-secondary {
-      background: rgba(255, 255, 255, 0.05);
-      color: var(--text-main);
-      border: 1px solid var(--card-border);
-    }
-    .btn-secondary:hover {
-      background: rgba(255, 255, 255, 0.1);
-      transform: translateY(-2px);
+      margin-bottom: 24px;
     }
     h2 {
       font-size: 20px;
-      color: #34d399;
-      margin: 24px 0 12px;
+      font-weight: 700;
+      margin-top: 32px;
+      margin-bottom: 12px;
+      color: #fff;
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 10px;
     }
-    h3 {
-      font-size: 16px;
-      color: #f3f4f6;
-      margin: 16px 0 6px;
-    }
+    h2 i { color: var(--accent); font-size: 18px; }
     p, li {
-      color: #d1d5db;
-      font-size: 14.5px;
-      line-height: 1.65;
-    }
-    ul {
-      margin-left: 20px;
-      margin-top: 8px;
-      margin-bottom: 12px;
-    }
-    li { margin-bottom: 6px; }
-    hr {
-      border: 0;
-      border-top: 1px solid var(--card-border);
-      margin: 24px 0;
-    }
-    .lang-section {
-      margin-top: 12px;
-    }
-    .contact-box {
-      background: rgba(16, 185, 129, 0.08);
-      border: 1px solid rgba(16, 185, 129, 0.2);
-      border-radius: 12px;
-      padding: 16px 20px;
-      margin-top: 20px;
-    }
-    footer {
-      text-align: center;
-      font-size: 13px;
       color: var(--text-muted);
-      margin-top: 30px;
+      font-size: 15px;
+      margin-bottom: 14px;
+    }
+    ul, ol {
+      padding-left: 24px;
+      margin-bottom: 18px;
+    }
+    li { margin-bottom: 8px; }
+    strong { color: var(--text-main); }
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      transition: opacity 0.2s;
+    }
+    a:hover { opacity: 0.8; }
+    .alert-box {
+      background: rgba(59, 130, 246, 0.1);
+      border-left: 4px solid var(--accent);
+      padding: 16px 20px;
+      border-radius: 8px;
+      margin: 20px 0;
+    }
+    .alert-box p {
+      color: var(--text-main);
+      margin: 0;
+      font-size: 14px;
+    }
+    .footer {
+      text-align: center;
+      padding-top: 24px;
+      color: var(--text-muted);
+      font-size: 13px;
+      border-top: 1px solid var(--card-border);
+      margin-top: 32px;
     }
   </style>
 </head>
 <body>
   <div class="wrap">
-    
-    <!-- Navigation -->
     <div class="nav-bar">
-      <a href="/" class="nav-link"><i class="fa-solid fa-layer-group"></i> Erdevir Labs</a>
-      <a href="/my-store/" class="nav-link"><i class="fa-solid fa-store"></i> App Store</a>
-      <a href="/soner-portfolio/" target="_blank" class="nav-link"><i class="fa-solid fa-user-astronaut"></i> Portfolio</a>
+      <a href="https://serdevir91.github.io" class="nav-link">
+        <i class="fa-solid fa-arrow-left"></i> Erdevir Labs
+      </a>
+      <span style="font-size: 13px; color: var(--text-muted);">Official Developer Documentation</span>
     </div>
 
-    <!-- App Overview -->
-    <section class="card">
-      <div class="app-hero">
-        <div class="app-icon">
-          <i class="fa-solid fa-mosque"></i>
-        </div>
-        <div class="app-info">
-          <h1>Ezan Vakti: Prayer Times Qibla</h1>
-          <p>Ezan Vakti Premium - Islamic Worship Assistant, Accurate Prayer Times, Qibla Compass & Quran</p>
-        </div>
+    <div class="card">
+      <div class="badge"><i class="fa-solid fa-user-shield"></i> Privacy Policy</div>
+      <h1>Ezan Vakti Premium Privacy Policy</h1>
+      <p class="subtitle">Effective Date: October 2026 | Last Updated: December 26, 2026 | Publisher: Soner Erdevir (Erdevir Labs)</p>
+
+      
+      <div class="alert-box">
+        <p><strong>Privacy Commitment:</strong> We respect your personal data. <strong>Ezan Vakti Premium</strong> needs no account, and we run no server that collects your data. The App uses a few online services for prayer times, maps, Quran content and ads. They are listed below.</p>
       </div>
 
-      <div class="pills">
-        <span class="pill"><i class="fa-brands fa-android"></i> Android</span>
-        <span class="pill"><i class="fa-solid fa-code"></i> Flutter</span>
-        <span class="pill"><i class="fa-solid fa-id-badge"></i> Package: <code>com.erdevirlabs.athan_premium</code></span>
-        <span class="pill"><i class="fa-solid fa-shield-halved"></i> No account needed</span>
-        <span class="pill"><i class="fa-solid fa-moon"></i> AMOLED Dark Mode</span>
-      </div>
-
-      <p>
-        <strong>Ezan Vakti Premium</strong> is a comprehensive Islamic assistant providing precise prayer times based on your GPS coordinates, high-precision live Qibla compass, Holy Quran with multilingual translations, digital tasbih tracker with haptics, and monthly worship progress tracking.
-      </p>
-
-      <div class="btn-row">
-        <a href="https://play.google.com/store/apps/details?id=com.erdevirlabs.athan_premium" target="_blank" class="btn btn-primary">
-          <i class="fa-brands fa-google-play"></i> Get it on Google Play
-        </a>
-        <a href="#privacy-en" class="btn btn-secondary">
-          <i class="fa-solid fa-file-shield"></i> Privacy Policy (EN)
-        </a>
-        <a href="#privacy-tr" class="btn btn-secondary">
-          <i class="fa-solid fa-file-shield"></i> Gizlilik Politikası (TR)
-        </a>
-      </div>
-    </section>
-
-    <!-- English Privacy Policy -->
-    <section class="card" id="privacy-en">
-      <h2><i class="fa-solid fa-globe"></i> Privacy Policy (English)</h2>
-      <p class="text-muted" style="font-size: 13px; color: var(--text-muted); margin-bottom: 16px;">Last Updated: December 26, 2026</p>
-
-      <p>
-        <strong>Ezan Vakti Premium</strong> ("the App", "we", "our") respects and protects your privacy. This Privacy Policy outlines our strict privacy-first practices and explains how data is handled.
-      </p>
-
-      <h3>1. Location Data</h3>
-      <p>
-        The App requests access to your device's location (GPS / Network) to calculate accurate Islamic Prayer Times (Fajr, Sunrise, Dhuhr, Asr, Maghrib, Isha) and the exact directional angle to the Kaaba in Mecca for the Qibla Compass, and to show nearby mosques.
-      </p>
+      <h2><i class="fa-solid fa-database"></i> 1. Information Collection and Storage</h2>
+      <p><strong>Local-First Storage:</strong> Any settings, cached content, or user preferences created in Ezan Vakti Premium are stored locally on your device in the private storage of the app. This includes your prayer log, dhikr counts, bookmarks and notes. We do not run servers that receive them.</p>
+      <p><strong>Location Data:</strong> with your permission, the App uses your location for prayer times, the Qibla direction and nearby mosques.</p>
       <ul>
-        <li><strong>On your device:</strong> the App calculates prayer times, the Qibla direction and the list of nearby mosques on your device. The mosque list is stored inside the App.</li>
-        <li><strong>Prayer time check:</strong> when you are online, the App sends your coordinates to the AlAdhan API (<code>api.aladhan.com</code>) to get the prayer times for your place.</li>
-        <li><strong>Place name:</strong> the App sends your coordinates to OpenStreetMap Nominatim (<code>nominatim.openstreetmap.org</code>) to show the name of your city or district.</li>
+        <li><strong>On your device:</strong> the App calculates prayer times, the Qibla direction and the list of nearby mosques on your device. The mosque list and the city names are stored inside the App.</li>
+        <li><strong>Prayer time check:</strong> when you are online, the App sends your position, rounded to about one kilometre, to the AlAdhan API (<code>api.aladhan.com</code>) to get the prayer times for your place.</li>
+        <li><strong>Older versions:</strong> versions before 1.0.42 send the position to AlAdhan without rounding, and also to OpenStreetMap Nominatim to show the name of your city. Update the App to stop this.</li>
         <li><strong>Mosque map:</strong> the map pictures come from OpenStreetMap (<code>tile.openstreetmap.org</code>). Its servers see your IP address and the map area you look at.</li>
         <li><strong>Directions:</strong> when you tap Directions, your maps app opens with the location of the mosque.</li>
         <li>We do not run a server that receives or stores your location. You can refuse the location permission or remove it at any time in the system settings.</li>
       </ul>
+      <p><strong>Quran content:</strong> Quran text, translations, tafsir and recitations are downloaded from AlQuran Cloud, QuranEnc, jsDelivr, Islamic Network and EveryAyah. These services see your IP address and the page or verse you open. We send them no name, account or location.</p>
+      <p><strong>Advertising:</strong> The free version shows ads from Unity LevelPlay and Unity Ads. These partners may collect and share the advertising ID, device and app information, IP address, and location if you allowed it, to show ads, measure them and prevent fraud. See the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity privacy policy</a>. You can reset or delete the advertising ID in your device settings. Premium removes the ads.</p>
+      <p><strong>Windows:</strong> The Microsoft Store version shows no ads and contains no advertising service. It uses the online services above for prayer times, maps and Quran content only.</p>
 
-      <h3>2. Device Sensors (Magnetometer & Accelerometer)</h3>
-      <p>
-        The Qibla Finder utilizes your device's built-in magnetometer sensor to detect magnetic north and smoothly orient the compass needle towards Mecca. Sensor readings are processed in real-time in memory and are never saved or transmitted.
-      </p>
 
-      <h3>3. Local Data Storage</h3>
-      <p>
-        All user preferences, custom zikr counters, prayer check-in records, bookmarks, and theme selections are stored strictly locally on your device via secure local key-value storage. This data never leaves your device and is erased upon uninstalling the application.
-      </p>
+      <h2><i class="fa-solid fa-cart-shopping"></i> 2. In-App Purchases & Subscriptions</h2>
+      <p>Payments are processed by the store you use: Google Play on Android, the Apple App Store on iPhone and iPad, and the Microsoft Store on Windows. We never receive, process or store your card or financial information. The app only stores whether a purchase is active.</p>
 
-      <h3>4. Notifications & Alarms</h3>
-      <p>
-        Local notification alarms are scheduled directly on your operating system to alert you at prayer times. These notifications run offline without connecting to external push notification servers.
-      </p>
+      <h2><i class="fa-solid fa-chart-line"></i> 3. Analytics and Crash Reports</h2>
+      <p>The app has no analytics of its own. Google Play, Apple and Microsoft may give us crash reports and performance figures of the system, following your system settings. These figures do not name you.</p>
 
-      <h3>5. Third-Party Services & Advertisements</h3>
-      <p>
-        The free version shows ads from Unity LevelPlay and Unity Ads. These partners may collect and share the advertising ID, device and app information, IP address, and location if you allowed it, to show ads, measure them and prevent fraud. See the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity privacy policy</a>. You can reset or delete the advertising ID in your device settings. Premium removes the ads.
-      </p>
-      <p>
-        Quran text, translations, tafsir and recitations are downloaded from AlQuran Cloud, QuranEnc, jsDelivr, Islamic Network and EveryAyah. These services see your IP address and the page or verse you open. We send them no name, account or location.
-      </p>
+      <h2><i class="fa-solid fa-child-reaching"></i> 4. Children's Privacy</h2>
+      <p>Our applications do not knowingly collect or solicit personal information from children under the age of 13. If you believe that a child has provided us with personal information, please contact us immediately.</p>
 
-      <h3>6. Children's Privacy</h3>
-      <p>
-        Our App does not knowingly collect or solicit personal data from children under the age of 13.
-      </p>
+      <h2><i class="fa-solid fa-user-shield"></i> 5. Data Security</h2>
+      <p>We employ industry-standard security safeguards to protect any data residing on your device. However, remember that no method of electronic storage or transmission over the internet is 100% secure.</p>
 
-      <div class="contact-box">
-        <strong>Contact Us:</strong> If you have any inquiries or questions regarding this policy, please reach us at:
-        <br>📧 Email: <a href="mailto:serdevir91@gmail.com" style="color: #34d399;">serdevir91@gmail.com</a>
+      <h2><i class="fa-solid fa-rotate"></i> 6. Changes to This Privacy Policy</h2>
+      <p>We may update our Privacy Policy periodically. You are advised to review this page periodically for any updates. Changes are effective immediately upon posting to this URL.</p>
+
+      <h2><i class="fa-solid fa-envelope"></i> 7. Contact Us</h2>
+      <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at:</p>
+      <p><strong>Email:</strong> <a href="mailto:serdevir91@gmail.com">serdevir91@gmail.com</a><br>
+      <strong>Developer:</strong> Soner Erdevir (Erdevir Labs)<br>
+      <strong>Official Portal:</strong> <a href="https://serdevir91.github.io">https://serdevir91.github.io</a></p>
+    
+
+      <div class="footer">
+        &copy; 2026 Erdevir Labs. All rights reserved. &bull; Contact: <a href="mailto:serdevir91@gmail.com">serdevir91@gmail.com</a>
       </div>
-    </section>
-
-    <!-- Turkish Privacy Policy -->
-    <section class="card" id="privacy-tr">
-      <h2><i class="fa-solid fa-shield-halved"></i> Gizlilik Politikası (Türkçe)</h2>
-      <p class="text-muted" style="font-size: 13px; color: var(--text-muted); margin-bottom: 16px;">Son Güncelleme: 26 Aralık 2026</p>
-
-      <p>
-        <strong>Ezan Vakti Premium</strong> ("Uygulama"), kullanıcılarının gizliliğine ve veri güvenliğine en üst düzeyde önem vermektedir. Bu metin, verilerinizin nasıl işlendiği hakkında bilgi verir.
-      </p>
-
-      <h3>1. Konum Verileri</h3>
-      <p>
-        Uygulama, bulunduğunuz konuma ait namaz vakitlerini (İmsak, Güneş, Öğle, İkindi, Akşam, Yatsı) ve Kâbe yönünü (Kıble Açısı) doğru hesaplamak, yakındaki camileri göstermek amacıyla konum iznine ihtiyaç duyar.
-      </p>
-      <ul>
-        <li><strong>Cihazınızda:</strong> namaz vakitleri, kıble yönü ve yakın cami listesi cihazınızda hesaplanır. Cami listesi uygulamanın içindedir.</li>
-        <li><strong>Vakit doğrulama:</strong> internet varken Uygulama, bulunduğunuz yerin vakitlerini almak için koordinatlarınızı AlAdhan servisine (<code>api.aladhan.com</code>) gönderir.</li>
-        <li><strong>Yer adı:</strong> şehir veya ilçe adını göstermek için koordinatlarınız OpenStreetMap Nominatim servisine (<code>nominatim.openstreetmap.org</code>) gönderilir.</li>
-        <li><strong>Cami haritası:</strong> harita görüntüleri OpenStreetMap'ten (<code>tile.openstreetmap.org</code>) gelir. Bu sunucular IP adresinizi ve baktığınız harita bölgesini görür.</li>
-        <li><strong>Yol tarifi:</strong> Yol tarifi'ne dokunduğunuzda harita uygulamanız caminin konumuyla açılır.</li>
-        <li>Konumunuzu alan veya saklayan bir sunucumuz yoktur. Konum iznini vermeyebilir veya sistem ayarlarından istediğiniz an kaldırabilirsiniz.</li>
-      </ul>
-
-      <h3>2. Cihaz Sensörleri</h3>
-      <p>
-        Kıble Pusulası özelliğinde Kâbe istikametini canlı olarak belirlemek için cihazınızın manyetometre (pusula) sensörü okunur. Bu veriler yalnızca anlık yön bulma için kullanılır, kaydedilmez.
-      </p>
-
-      <h3>3. Yerel Veri Saklama</h3>
-      <p>
-        Zikir sayılarınız, namaz kılma takip kayıtlarınız, Kur'an-ı Kerim'de kaldığınız ayetler ve tema tercihleriniz tamamen cihazınızın yerel hafızasında saklanır.
-      </p>
-
-      <h3>4. Bildirimler ve Ezan Alarmları</h3>
-      <p>
-        Ezan vakti alarmları cihazınızın yerel bildirim sistemi üzerinden kurulur ve internet bağlantısına ihtiyaç duymadan çevrimdışı çalışır.
-      </p>
-
-      <h3>5. Üçüncü Taraf Reklam Hizmetleri</h3>
-      <p>
-        Ücretsiz sürümde Unity LevelPlay ve Unity Ads reklamları gösterilir. Bu ortaklar reklam göstermek, ölçmek ve sahteciliği önlemek için reklam kimliğini, cihaz ve uygulama bilgisini, IP adresini ve izin verdiyseniz konumu toplayıp paylaşabilir. Ayrıntı: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity gizlilik politikası</a>. Reklam kimliğini cihaz ayarlarından sıfırlayabilir veya silebilirsiniz. Premium reklamları kaldırır.
-      </p>
-      <p>
-        Kur'an metni, meal, tefsir ve ses kayıtları AlQuran Cloud, QuranEnc, jsDelivr, Islamic Network ve EveryAyah servislerinden indirilir. Bu servisler IP adresinizi ve açtığınız sayfayı veya ayeti görür. Onlara ad, hesap veya konum göndermeyiz.
-      </p>
-
-      <div class="contact-box">
-        <strong>İletişim:</strong> Gizlilik politikamız ile ilgili her türlü soru ve geri bildiriminiz için:
-        <br>📧 E-posta: <a href="mailto:serdevir91@gmail.com" style="color: #34d399;">serdevir91@gmail.com</a>
-      </div>
-    </section>
-
-    <footer>
-      <p>&copy; 2026 Erdevir Labs. All rights reserved. | <a href="/app-ads.txt" style="color: var(--accent-emerald);">app-ads.txt</a></p>
-    </footer>
-
+    </div>
   </div>
 </body>
 </html>
