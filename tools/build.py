@@ -89,7 +89,7 @@ def top(here=''):
     """The menu. The portfolio (repository soner-portfolio, src/App.jsx) shows the same one."""
     items = ''.join(f'<a href="{href}"{" aria-current=page" if here == href else ""}>{label}</a>'
                     for href, label in (('/', 'Apps'), (D['portfolio'], 'Portfolio'), ('/contact/', 'Contact')))
-    return (f'<header class="top"><div class="wrap"><a class="brand" href="/"><img src="/icons/studio.svg" alt="" width="30" height="30">Erdevir Labs</a>'
+    return (f'<header class="top"><div class="wrap"><a class="brand" href="/"><img src="/icons/mark.svg" alt="" width="30" height="28">Erdevir <span>Labs</span></a>'
             f'<nav aria-label="Main">{items}</nav></div></header>')
 
 
@@ -145,7 +145,7 @@ def index():
     filt = [('all', 'Everything'), ('game', 'Games'), ('tool', 'Everyday tools'), ('work', 'Work and making'), ('android', 'Android'), ('windows', 'Windows'), ('open', 'Open source')]
     fb = ''.join(f'<button type="button" data-k="{k}" aria-pressed="{str(k == "all").lower()}">{v}</button>' for k, v in filt)
     shelves = ''.join(f'<section class="shelf" id="{k}s"><h2>{v}</h2><ul class="grid">{"".join(card(a) for a in APPS if a["kind"] == k)}</ul></section>' for k, v in KINDS if any(a['kind'] == k for a in APPS))
-    return f'''{head('Erdevir Labs: games and tools for phone and PC', desc, '/', '#ffffff', '/icons/supzip.png')}
+    return f'''{head('Erdevir Labs: games and tools for phone and PC', desc, '/', '#111b26', '/icons/cover.png')}
 <script type="application/ld+json">{ld}</script>
 </head>
 <body>
@@ -217,7 +217,7 @@ def page(a):
     ld = json.dumps({'@context': 'https://schema.org', '@type': 'SoftwareApplication', 'name': a['name'], 'description': a['text'], 'operatingSystem': osn,
                      'applicationCategory': {'game': 'GameApplication', 'tool': 'UtilitiesApplication', 'work': 'BusinessApplication'}[a['kind']],
                      'image': SITE + a['icon'], 'author': {'@type': 'Organization', 'name': D['studio']}}, ensure_ascii=False)
-    return f'''{head(f'{a["name"]} by Erdevir Labs', a['line'] + ' ' + a['text'], f'/apps/{a["id"]}/', c['bg'], a['icon'])}
+    return f'''{head(f'{a["name"]} by Erdevir Labs', a['line'] + ' ' + a['text'], f'/apps/{a["id"]}/', '#111b26', a['icon'])}
 <script type="application/ld+json">{ld}</script>
 </head>
 <body>
@@ -242,7 +242,7 @@ def page(a):
 
 def contact():
     opts = ''.join(f'<optgroup label="{v}">' + ''.join(f'<option value="{a["id"]}">{e(a["name"])}</option>' for a in APPS if a['kind'] == k) + '</optgroup>' for k, v in KINDS)
-    return f'''{head('Contact Erdevir Labs', 'Ask Erdevir Labs a question about an app, a purchase or a project. The answer comes by e-mail.', '/contact/', '#ffffff', '/icons/supzip.png')}
+    return f'''{head('Contact Erdevir Labs', 'Ask Erdevir Labs a question about an app, a purchase or a project. The answer comes by e-mail.', '/contact/', '#111b26', '/icons/cover.png')}
 </head>
 <body>
 {top('/contact/')}
@@ -268,7 +268,7 @@ def contact():
 
 
 def sent():
-    return f'''{head('Question sent', 'Your question was sent to Erdevir Labs.', '/contact/sent.html', '#ffffff', '/icons/supzip.png')}
+    return f'''{head('Question sent', 'Your question was sent to Erdevir Labs.', '/contact/sent.html', '#111b26', '/icons/cover.png')}
 <meta name="robots" content="noindex">
 </head>
 <body>
@@ -281,7 +281,7 @@ def sent():
 
 
 def site_privacy():
-    return f'''{head('Privacy on this website', 'What erdevirlabs.com does with your data.', '/contact/privacy.html', '#ffffff', '/icons/supzip.png')}
+    return f'''{head('Privacy on this website', 'What erdevirlabs.com does with your data.', '/contact/privacy.html', '#111b26', '/icons/cover.png')}
 </head>
 <body>
 {top('/contact/')}
