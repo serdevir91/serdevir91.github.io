@@ -257,7 +257,7 @@ def contact():
 <label class="skip" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
 <button class="btn" type="submit">Send question</button>
 <p class="note" role="status"></p>
-<p class="fineprint">Your name, address and question are used only to answer you. The copy on the server is deleted after 90 days. Our answer is sent through Resend, which keeps it for 30 days. <a href="/contact/privacy.html">Privacy on this website</a></p>
+<p class="fineprint">Your name, address and question are used only to answer you. The copy on the server is deleted after 90 days. <a href="/contact/privacy.html">Privacy on this website</a></p>
 </form>
 </main>
 {foot()}
@@ -288,7 +288,7 @@ def site_privacy():
 <main class="read wrap"><h1>Privacy on this website</h1>
 <p>This page is about the website erdevirlabs.com. Each app has its own privacy policy, linked on the page of the app.</p>
 <h2>Questions you send</h2>
-<p>The contact form asks for your name, your e-mail address, the subject and your question. They are used only to answer you. The message is stored on our own server and sent to our mailbox through Cloudflare, and the mailbox is at Google (Gmail). The copy on the server is deleted after 90 days. To have the e-mail deleted too, write to <a href="mailto:{D['email']}">{D['email']}</a>.</p>
+<p>The contact form asks for your name, your e-mail address, the subject and your question. They are used only to answer you. The message is stored on our own server and sent to our mailbox through Cloudflare, and the mailbox is at Google (Gmail). The copy on the server is deleted after 90 days. Our answer is sent through Resend, which keeps it for 30 days. To have the e-mail deleted too, write to <a href="mailto:{D['email']}">{D['email']}</a>.</p>
 <h2>Videos</h2>
 <p>The videos are on YouTube. Their preview pictures are loaded from YouTube, so Google receives your IP address on pages that have a video. The player itself loads only after you press play, and then the privacy policy of Google applies.</p>
 <h2>Visits</h2>
