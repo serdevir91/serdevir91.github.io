@@ -650,11 +650,11 @@
       "name": "Nightdelve",
       "kind": "game",
       "line": "Mine, craft and build by day. Survive the night.",
-      "text": "A 3D block world where you mine, craft and build, played as a run. Every level offers three powers and you keep one. On the seventh night the Warden comes for you.",
+      "text": "A 3D block world where you mine, craft and build, played as a run. Every level offers three powers and you keep one. Fourteen biomes full of animals wait outside, and every seventh night a new boss comes for you.",
       "points": [
-        "Mine, craft and build in an open block world",
+        "1,300 blocks, 14 biomes and 14 kinds of animals",
         "25 powers that stack and combine",
-        "A boss that breaks through walls",
+        "Six bosses, a new one every seven nights",
         "Your world and base stay when you die",
         "Works offline, no account"
       ],
