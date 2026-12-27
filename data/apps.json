@@ -1,6 +1,6 @@
 {
   "studio": "Erdevir Labs",
-  "email": "serdevir91@gmail.com",
+  "email": "info@erdevirlabs.com",
   "playDeveloper": "https://play.google.com/store/apps/dev?id=6728487283410636967",
   "github": "https://github.com/serdevir91",
   "portfolio": "/portfolio/",
@@ -52,7 +52,15 @@
       "soon": [
         "ios"
       ],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [
+        {
+          "id": "NoguizyzFQo",
+          "title": "App preview",
+          "tall": false
+        }
+      ],
+      "featured": true
     },
     {
       "id": "workout_tracker",
@@ -81,7 +89,15 @@
       "soon": [
         "ios"
       ],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [
+        {
+          "id": "eWZZhwlncmk",
+          "title": "App preview",
+          "tall": false
+        }
+      ],
+      "featured": true
     },
     {
       "id": "ezan_vakti",
@@ -111,7 +127,15 @@
         "windows",
         "ios"
       ],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [
+        {
+          "id": "uB9XcPOly4I",
+          "title": "App preview",
+          "tall": false
+        }
+      ],
+      "featured": true
     },
     {
       "id": "sneaky_rogue",
@@ -141,7 +165,25 @@
       "soon": [
         "ios"
       ],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [
+        {
+          "id": "JPDBeDezN5E",
+          "title": "Gameplay",
+          "tall": false
+        },
+        {
+          "id": "vJGR5wTE-aM",
+          "title": "What if Snake had power-ups?",
+          "tall": true
+        },
+        {
+          "id": "ON-TL-i6qVI",
+          "title": "A snake that breathes fire",
+          "tall": true
+        }
+      ],
+      "featured": false
     },
     {
       "id": "autoshare",
@@ -171,7 +213,15 @@
       "soon": [
         "ios"
       ],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [
+        {
+          "id": "kKGBBgB4l-Q",
+          "title": "App preview",
+          "tall": false
+        }
+      ],
+      "featured": false
     },
     {
       "id": "markdown_keeper",
@@ -201,7 +251,15 @@
       "soon": [
         "ios"
       ],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [
+        {
+          "id": "ly5MiXWUIhI",
+          "title": "App preview",
+          "tall": false
+        }
+      ],
+      "featured": false
     },
     {
       "id": "flappy_rogue",
@@ -231,7 +289,25 @@
         "windows",
         "ios"
       ],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [
+        {
+          "id": "ffPSGZZsaxI",
+          "title": "Gameplay",
+          "tall": false
+        },
+        {
+          "id": "EVamcdjt6qo",
+          "title": "One tap. One giant boss.",
+          "tall": true
+        },
+        {
+          "id": "_K4-3W7_Tvw",
+          "title": "Fireballs vs pillars",
+          "tall": true
+        }
+      ],
+      "featured": true
     },
     {
       "id": "my_language_tracker",
@@ -261,7 +337,15 @@
         "windows",
         "ios"
       ],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [
+        {
+          "id": "VCpvdNAURkU",
+          "title": "App preview",
+          "tall": false
+        }
+      ],
+      "featured": false
     },
     {
       "id": "roadster_challenge",
@@ -291,7 +375,25 @@
         "windows",
         "ios"
       ],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [
+        {
+          "id": "NUKY7chTkKY",
+          "title": "Gameplay",
+          "tall": false
+        },
+        {
+          "id": "qDiKI93_03Y",
+          "title": "Hit hyperboost",
+          "tall": true
+        },
+        {
+          "id": "V1rWRh6fPXM",
+          "title": "No brakes. Just loops.",
+          "tall": true
+        }
+      ],
+      "featured": true
     },
     {
       "id": "core_defender",
@@ -321,7 +423,25 @@
       "soon": [
         "ios"
       ],
-      "orient": "wide"
+      "orient": "wide",
+      "videos": [
+        {
+          "id": "An6rNLjfaDc",
+          "title": "Gameplay",
+          "tall": false
+        },
+        {
+          "id": "5T46yLctDQo",
+          "title": "Evolve your weapon",
+          "tall": true
+        },
+        {
+          "id": "TvTicXpsyP0",
+          "title": "It started as one fireball",
+          "tall": true
+        }
+      ],
+      "featured": true
     },
     {
       "id": "unbolt",
@@ -351,7 +471,20 @@
       "soon": [
         "ios"
       ],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [
+        {
+          "id": "JiiuEejmCm4",
+          "title": "Unscrew it all",
+          "tall": true
+        },
+        {
+          "id": "DMfsLxywfWs",
+          "title": "Don’t fill the tray",
+          "tall": true
+        }
+      ],
+      "featured": false
     },
     {
       "id": "ferrow",
@@ -380,7 +513,9 @@
       "soon": [
         "android"
       ],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [],
+      "featured": true
     },
     {
       "id": "yansi",
@@ -409,7 +544,9 @@
       "soon": [
         "android"
       ],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [],
+      "featured": false
     },
     {
       "id": "blockgrove",
@@ -439,7 +576,9 @@
         "windows",
         "ios"
       ],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [],
+      "featured": false
     },
     {
       "id": "mixmere",
@@ -470,7 +609,9 @@
         "windows",
         "ios"
       ],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [],
+      "featured": false
     },
     {
       "id": "wordloom",
@@ -500,7 +641,9 @@
         "windows",
         "ios"
       ],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [],
+      "featured": false
     },
     {
       "id": "castaway_isles",
@@ -528,7 +671,9 @@
       "soon": [
         "android"
       ],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [],
+      "featured": false
     },
     {
       "id": "fastwell",
@@ -557,7 +702,9 @@
         "android",
         "ios"
       ],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [],
+      "featured": false
     },
     {
       "id": "tillwise",
@@ -587,7 +734,9 @@
         "android",
         "ios"
       ],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [],
+      "featured": false
     },
     {
       "id": "stridemap",
@@ -616,7 +765,9 @@
         "android",
         "ios"
       ],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [],
+      "featured": false
     },
     {
       "id": "homespun",
@@ -645,7 +796,9 @@
         "android",
         "ios"
       ],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [],
+      "featured": false
     },
     {
       "id": "wherelens",
@@ -673,7 +826,9 @@
       "soon": [
         "ios"
       ],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [],
+      "featured": false
     },
     {
       "id": "doomscroll",
@@ -699,7 +854,9 @@
         "privacy": "/doomscroll/privacy.html"
       },
       "soon": [],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [],
+      "featured": false
     },
     {
       "id": "tezgah",
@@ -724,7 +881,9 @@
         "github": "https://github.com/serdevir91/tezgah"
       },
       "soon": [],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [],
+      "featured": false
     },
     {
       "id": "parca_takip_erp",
@@ -749,7 +908,9 @@
         "github": "https://github.com/serdevir91/parca-takip-erp"
       },
       "soon": [],
-      "orient": "wide"
+      "orient": "wide",
+      "videos": [],
+      "featured": false
     },
     {
       "id": "openscad_ai",
@@ -775,7 +936,9 @@
         "web": "/openscad-ai/"
       },
       "soon": [],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [],
+      "featured": false
     },
     {
       "id": "stokapp",
@@ -801,7 +964,9 @@
         "web": "/Stokapp/"
       },
       "soon": [],
-      "orient": "tall"
+      "orient": "tall",
+      "videos": [],
+      "featured": false
     }
   ]
 }

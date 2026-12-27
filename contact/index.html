@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head><script>if(location.hostname==='serdevir91.github.io')location.replace('https://erdevirlabs.com'+location.pathname+location.search+location.hash)</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Erdevir Labs</title>
+<meta name="description" content="Ask Erdevir Labs a question about an app, a purchase or a project. The answer comes by e-mail.">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://erdevirlabs.com/contact/">
+<meta property="og:title" content="Contact Erdevir Labs">
+<meta property="og:description" content="Ask Erdevir Labs a question about an app, a purchase or a project. The answer comes by e-mail.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://erdevirlabs.com/contact/">
+<meta property="og:image" content="https://erdevirlabs.com/icons/supzip.png">
+<link rel="icon" href="/icons/studio.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=7908a500">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="/"><img src="/icons/studio.svg" alt="" width="30" height="30">Erdevir Labs</a><nav aria-label="Main"><a href="/">Apps</a><a href="/portfolio/">Portfolio</a><a href="/contact/" aria-current=page>Contact</a></nav></div></header>
+<main class="ask wrap">
+<div><h1>Write to us</h1><p class="txt">Found a bug, lost a purchase or have an idea? Name the app and your device, and you get an answer from the person who wrote it.</p>
+<p>You can also write to <a href="mailto:info@erdevirlabs.com">info@erdevirlabs.com</a>.</p></div>
+<form id="ask" action="/api/contact" method="post">
+<label>Your name<input name="name" autocomplete="name" maxlength="80" required></label>
+<label>Your e-mail<input name="email" type="email" autocomplete="email" maxlength="160" required><small>The answer goes to this address.</small></label>
+<label>What is it about?<select name="about"><option value="general">A general question</option><option value="portfolio">Portfolio, work or a project</option><optgroup label="Games"><option value="sneaky_rogue">Snakey Rogue</option><option value="flappy_rogue">Flappy Rogue</option><option value="roadster_challenge">Roadster Challenge</option><option value="core_defender">Core Defender</option><option value="unbolt">Unbolt</option><option value="blockgrove">Blockgrove</option><option value="mixmere">Mixmere</option><option value="wordloom">Wordloom</option><option value="castaway_isles">Castaway Isles</option><option value="wherelens">Wherelens</option></optgroup><optgroup label="Everyday tools"><option value="supzip">SupZip</option><option value="workout_tracker">Workout Tracker</option><option value="ezan_vakti">Ezan Vakti</option><option value="autoshare">AutoShare</option><option value="markdown_keeper">Markdown Keeper</option><option value="my_language_tracker">My Language Tracker</option><option value="ferrow">Ferrow</option><option value="yansi">Yansi</option><option value="fastwell">Fastwell</option><option value="tillwise">Tillwise</option><option value="stridemap">Stridemap</option><option value="homespun">Homespun</option><option value="doomscroll">Doomscroll</option></optgroup><optgroup label="Work and making"><option value="tezgah">TEZGAH</option><option value="parca_takip_erp">Parça Takip ERP</option><option value="openscad_ai">OpenSCAD AI</option><option value="stokapp">Stokapp</option></optgroup></select></label>
+<label>Your question<textarea name="message" rows="8" minlength="10" maxlength="5000" required></textarea></label>
+<label class="skip" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
+<button class="btn" type="submit">Send question</button>
+<p class="note" role="status"></p>
+<p class="fineprint">Your name, address and question are used only to answer you. The copy on the server is deleted after 90 days. <a href="/contact/privacy.html">Privacy on this website</a></p>
+</form>
+</main>
+<footer class="foot wrap"><span>© 2026 Erdevir Labs</span><a href="mailto:info@erdevirlabs.com">info@erdevirlabs.com</a><a href="/contact/privacy.html">Privacy</a><a href="https://play.google.com/store/apps/dev?id=6728487283410636967">Google Play page</a><a href="https://github.com/serdevir91">GitHub</a><span>Chronicle Lens: <a href="/chronicle-lens-legal/privacy.html">privacy</a>, <a href="/chronicle-lens-legal/terms.html">terms</a></span></footer>
+<script src="/assets/site.js?v=6a373145" defer></script>
+</body>
+</html>
