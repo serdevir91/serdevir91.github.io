@@ -257,7 +257,7 @@ def contact():
 <label class="skip" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
 <button class="btn" type="submit">Send question</button>
 <p class="note" role="status"></p>
-<p class="fineprint">Your name, address and question are used only to answer you. The copy on the server is deleted after 90 days. <a href="/contact/privacy.html">Privacy on this website</a></p>
+<p class="fineprint">Your name, address and question are used only to answer you. The copy on the server is deleted after 90 days. Our answer is sent through Resend, which keeps it for 30 days. <a href="/contact/privacy.html">Privacy on this website</a></p>
 </form>
 </main>
 {foot()}
