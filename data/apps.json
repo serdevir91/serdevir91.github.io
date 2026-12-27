@@ -646,6 +646,37 @@
       "featured": false
     },
     {
+      "id": "nightdelve",
+      "name": "Nightdelve",
+      "kind": "game",
+      "line": "Dig by day. Pick a power. Survive seven nights.",
+      "text": "A block world you can dig up and build on, played as a run. Every level offers three powers and you keep one. On the seventh night the Warden comes for you.",
+      "points": [
+        "25 powers that stack and combine",
+        "A boss that breaks through walls",
+        "Your world and base stay when you die",
+        "Works offline, no account"
+      ],
+      "colors": {
+        "bg": "#241a55",
+        "ink": "#f3eeff",
+        "btn": "#48e0cc",
+        "btnInk": "#0c1f1c"
+      },
+      "icon": "/icons/nightdelve.png",
+      "links": {
+        "privacy": "/nightdelve/privacy.html",
+        "terms": "/nightdelve/terms.html",
+        "support": "/nightdelve/support.html"
+      },
+      "soon": [
+        "android"
+      ],
+      "orient": "wide",
+      "videos": [],
+      "featured": false
+    },
+    {
       "id": "castaway_isles",
       "name": "Castaway Isles",
       "kind": "game",
