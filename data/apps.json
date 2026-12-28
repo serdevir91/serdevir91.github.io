@@ -650,12 +650,12 @@
       "name": "Nightdelve",
       "kind": "game",
       "line": "Mine, craft and build by day. Survive the night.",
-      "text": "A 3D block world where you mine, craft and build, played as a run. Every level offers three powers and you keep one. Fourteen biomes full of animals wait outside, and every seventh night a new boss comes for you.",
+      "text": "A 3D block world where you mine, craft and build, played as a run. Every level offers three powers and you keep one. Merchants, caravans and walled cities, castles and sky islands wait in nineteen biomes, and every seventh night a new boss comes for you.",
       "points": [
-        "1,300 blocks, 14 biomes and 14 kinds of animals",
+        "1,300 blocks, 19 biomes and 14 kinds of animals",
+        "Villages and cities to trade with and defend",
         "25 powers that stack and combine",
         "Six bosses, a new one every seven nights",
-        "Your world and base stay when you die",
         "Works offline, no account"
       ],
       "colors": {
@@ -671,7 +671,8 @@
         "support": "/nightdelve/support.html"
       },
       "soon": [
-        "android"
+        "android",
+        "windows"
       ],
       "orient": "wide",
       "videos": [],
