@@ -120,11 +120,11 @@
       "icon": "/icons/ezan_vakti.png",
       "links": {
         "play": "https://play.google.com/store/apps/details?id=com.erdevirlabs.athan_premium",
+        "msstore": "https://apps.microsoft.com/detail/9NDXFMPPT2PX",
         "privacy": "/ezan-vakti-privacy/privacy.html",
         "terms": "/ezan-vakti-privacy/terms.html"
       },
       "soon": [
-        "windows",
         "ios"
       ],
       "orient": "tall",
@@ -282,11 +282,11 @@
       "icon": "/icons/flappy_rogue.png",
       "links": {
         "play": "https://play.google.com/store/apps/details?id=www.flappyrogue.app",
+        "msstore": "https://apps.microsoft.com/detail/9NZKJLLBQ100",
         "privacy": "/flappy-rogue-privacy/privacy.html",
         "terms": "/flappy-rogue-privacy/terms.html"
       },
       "soon": [
-        "windows",
         "ios"
       ],
       "orient": "tall",
@@ -330,11 +330,11 @@
       "icon": "/icons/my_language_tracker.png",
       "links": {
         "play": "https://play.google.com/store/apps/details?id=www.mylanguagetracker.app",
+        "msstore": "https://apps.microsoft.com/detail/9NXBVBMZL9BZ",
         "privacy": "/my-language-tracker-privacy/privacy.html",
         "terms": "/my-language-tracker-privacy/terms.html"
       },
       "soon": [
-        "windows",
         "ios"
       ],
       "orient": "tall",
@@ -368,11 +368,11 @@
       "icon": "/icons/roadster_challenge.png",
       "links": {
         "play": "https://play.google.com/store/apps/details?id=www.roadsterchallenge.app",
+        "msstore": "https://apps.microsoft.com/detail/9NC0SCQVXDKW",
         "privacy": "/roadster-challenge-privacy/privacy.html",
         "terms": "/roadster-challenge-privacy/terms.html"
       },
       "soon": [
-        "windows",
         "ios"
       ],
       "orient": "tall",
@@ -568,12 +568,12 @@
       },
       "icon": "/icons/blockgrove.png",
       "links": {
+        "msstore": "https://apps.microsoft.com/detail/9PGPKXBDN3HD",
         "privacy": "/blockgrove/privacy.html",
         "terms": "/blockgrove/terms.html"
       },
       "soon": [
         "android",
-        "windows",
         "ios"
       ],
       "orient": "tall",
@@ -600,13 +600,13 @@
       },
       "icon": "/icons/mixmere.png",
       "links": {
+        "msstore": "https://apps.microsoft.com/detail/9NN83S6F98XL",
         "privacy": "/mixmere/privacy.html",
         "terms": "/mixmere/terms.html",
         "support": "/mixmere/support.html"
       },
       "soon": [
         "android",
-        "windows",
         "ios"
       ],
       "orient": "tall",
@@ -633,12 +633,12 @@
       },
       "icon": "/icons/wordloom.png",
       "links": {
+        "msstore": "https://apps.microsoft.com/detail/9P97ND69ZNQ2",
         "privacy": "/wordloom/privacy.html",
         "terms": "/wordloom/terms.html"
       },
       "soon": [
         "android",
-        "windows",
         "ios"
       ],
       "orient": "tall",
