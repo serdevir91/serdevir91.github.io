@@ -1,46 +1,35 @@
-// Slideshow, app search, YouTube players and the contact form. Without this file the pages still show
+// Scroll scenes, app search, YouTube players and the contact form. Without this file the pages still show
 // every app, the videos open on YouTube and the form is sent as a normal page.
 (() => {
   const $ = (s, p = document) => p.querySelector(s), $$ = (s, p = document) => [...p.querySelectorAll(s)];
 
-  // ---------- slideshow ----------
-  const hero = $('.hero');
-  if (hero) {
-    const slides = $$('.slide', hero), tabs = $$('.tabs button', hero), hold = $('.hold', hero);
-    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    let now = 0, timer, paused = calm, over = false;
-    const fetchPics = s => $$('img[data-src]', s).forEach(i => { i.src = i.dataset.src; i.removeAttribute('data-src'); });
-    const show = i => {
-      now = (i + slides.length) % slides.length;
-      fetchPics(slides[now]); fetchPics(slides[(now + 1) % slides.length]);
-      slides.forEach((s, n) => s.classList.toggle('on', n === now));
-      tabs.forEach((t, n) => n === now ? t.setAttribute('aria-current', 'true') : t.removeAttribute('aria-current'));
-      for (const k of ['--bg', '--ink', '--btn', '--btn-ink']) hero.style.setProperty(k, slides[now].style.getPropertyValue(k));
-      const t = tabs[now], box = t.parentElement;
-      box.scrollTo({ left: t.offsetLeft - box.clientWidth / 2, behavior: 'smooth' });
-    };
-    const plan = () => { clearTimeout(timer); if (!paused && !over && !document.hidden) timer = setTimeout(() => { show(now + 1); plan(); }, 6000); };
-    const label = () => { hold.textContent = paused ? 'Play' : 'Pause'; };
-    tabs.forEach((t, i) => t.addEventListener('click', () => { show(i); plan(); }));
-    hold.addEventListener('click', () => { paused = !paused; label(); plan(); });
-    hero.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') { over = true; plan(); } });
-    hero.addEventListener('pointerleave', () => { over = false; plan(); });
-    hero.addEventListener('focusin', () => { over = true; plan(); });
-    hero.addEventListener('focusout', () => { over = false; plan(); });
-    hero.addEventListener('keydown', e => {
-      const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
-      if (d) { show(now + d); if (tabs.includes(document.activeElement)) tabs[now].focus(); }
-    });
-    let x = null, y = 0;
-    hero.addEventListener('touchstart', e => { x = e.target.closest('.tabs') ? null : e.touches[0].clientX; y = e.touches[0].clientY; }, { passive: true });
-    hero.addEventListener('touchend', e => {
-      if (x === null) return;
-      const dx = e.changedTouches[0].clientX - x, dy = e.changedTouches[0].clientY - y;
-      if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4) { show(now + (dx < 0 ? 1 : -1)); plan(); }
-    });
-    document.addEventListener('visibilitychange', plan);
-    if (slides.length > 1) { $('.ctrl', hero).hidden = false; label(); plan(); }
-  }
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // ---------- menu line, and the phone to PC scene that plays while you scroll ----------
+  const menu = $('.top'), relay = $('.relay'), pin = relay && $('.pin', relay);
+  const parts = relay ? $$('[data-a]', relay) : [];
+  const pinned = matchMedia('(min-width: 68rem) and (min-height: 43rem)');
+  const clamp = n => Math.min(1, Math.max(0, n));
+  const paint = () => {
+    if (menu) menu.classList.toggle('down', scrollY > 8);
+    if (!relay || calm) return;
+    if (pinned.matches) {
+      const box = relay.getBoundingClientRect(), pad = parseFloat(getComputedStyle(relay).paddingTop);
+      const t = clamp((parseFloat(getComputedStyle(pin).top) - box.top - pad) / (box.height - pad - pin.offsetHeight));
+      parts.forEach(el => el.style.setProperty('--p', (1 - (1 - clamp((t - el.dataset.a) / (el.dataset.b - el.dataset.a))) ** 3).toFixed(3)));
+    } else {
+      parts.forEach(el => { if (el.matches('li,.done')) el.style.setProperty('--p', clamp((innerHeight * .82 - el.getBoundingClientRect().top) / 110).toFixed(3)); else el.style.removeProperty('--p'); });
+    }
+  };
+  let frame = 0;
+  const later = () => { frame ||= requestAnimationFrame(() => { frame = 0; paint(); }); };
+  addEventListener('scroll', later, { passive: true });
+  addEventListener('resize', later);
+  paint();
+
+  // ---------- icons that drop in beside their words ----------
+  const seen = new IntersectionObserver(list => list.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); seen.unobserve(x.target); } }), { rootMargin: '0px 0px -18% 0px' });
+  $$('.pop').forEach(x => seen.observe(x));
 
   // ---------- search and filter ----------
   const q = $('#q');
