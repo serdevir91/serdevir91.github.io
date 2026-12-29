@@ -675,7 +675,23 @@
         "android"
       ],
       "orient": "wide",
-      "videos": [{"id": "m5oT6oCvLAE", "title": "Official trailer", "tall": false}, {"id": "DbS3-iPt4q0", "title": "The world", "tall": false}, {"id": "muErPkI10J8", "title": "Gameplay", "tall": false}],
+      "videos": [
+        {
+          "id": "m5oT6oCvLAE",
+          "title": "Official trailer",
+          "tall": false
+        },
+        {
+          "id": "DbS3-iPt4q0",
+          "title": "The world",
+          "tall": false
+        },
+        {
+          "id": "muErPkI10J8",
+          "title": "Gameplay",
+          "tall": false
+        }
+      ],
       "featured": false
     },
     {
@@ -967,34 +983,6 @@
       "links": {
         "github": "https://github.com/serdevir91/openscad-ai",
         "web": "/openscad-ai/"
-      },
-      "soon": [],
-      "orient": "tall",
-      "videos": [],
-      "featured": false
-    },
-    {
-      "id": "stokapp",
-      "name": "Stokapp",
-      "kind": "work",
-      "line": "Stock and sales for a small shop.",
-      "text": "Keep products, stock levels and sales in one place, with barcodes and simple reports.",
-      "points": [
-        "Barcode support",
-        "Income and stock reports",
-        "Runs in the browser or as a desktop app",
-        "Open source"
-      ],
-      "colors": {
-        "bg": "#0d8a5b",
-        "ink": "#ffffff",
-        "btn": "#d7ffe9",
-        "btnInk": "#033a25"
-      },
-      "icon": "/icons/stokapp.png",
-      "links": {
-        "github": "https://github.com/serdevir91/Stokapp",
-        "web": "/Stokapp/"
       },
       "soon": [],
       "orient": "tall",

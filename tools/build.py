@@ -121,7 +121,7 @@ def foot():
 def where(a):
     """Platforms with a live page, as shown on a card."""
     live = [v for k, v in (('play', 'Android'), ('msstore', 'Windows'), ('web', 'Browser')) if k in a['links']]
-    if a['id'] in ('tezgah', 'parca_takip_erp', 'openscad_ai', 'stokapp') and 'Windows' not in live:
+    if a['id'] in ('tezgah', 'parca_takip_erp', 'openscad_ai') and 'Windows' not in live:
         live.append('Windows')
     if a['id'] == 'doomscroll':
         live.append('Android')
