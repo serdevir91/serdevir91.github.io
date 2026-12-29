@@ -666,13 +666,13 @@
       },
       "icon": "/icons/nightdelve.png",
       "links": {
+        "msstore": "https://apps.microsoft.com/detail/9PB55G60776S",
         "privacy": "/nightdelve/privacy.html",
         "terms": "/nightdelve/terms.html",
         "support": "/nightdelve/support.html"
       },
       "soon": [
-        "android",
-        "windows"
+        "android"
       ],
       "orient": "wide",
       "videos": [{"id": "m5oT6oCvLAE", "title": "Official trailer", "tall": false}, {"id": "DbS3-iPt4q0", "title": "The world", "tall": false}, {"id": "muErPkI10J8", "title": "Gameplay", "tall": false}],
