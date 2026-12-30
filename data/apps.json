@@ -700,11 +700,12 @@
       "name": "Castaway Isles",
       "kind": "game",
       "line": "Build a pixel-art city on your own island.",
-      "text": "Draw roads, paint zones and connect power and water. Cottages grow into towers when the city works.",
+      "text": "Draw roads, paint zones and connect power and water. Cottages grow into towers, windows light up at night and boats cross the bay.",
       "points": [
         "Homes, shops, offices and industry",
         "Power, water and a view under the ground",
         "Reclaim land from the sea",
+        "Day and night, rain, seasons and a moving sea",
         "No build timers"
       ],
       "colors": {
@@ -715,12 +716,11 @@
       },
       "icon": "/icons/castaway_isles.png",
       "links": {
+        "play": "https://play.google.com/store/apps/details?id=www.castawayisles.app",
         "privacy": "/castaway-isles-privacy/privacy.html",
         "terms": "/castaway-isles-privacy/terms.html"
       },
-      "soon": [
-        "android"
-      ],
+      "soon": [],
       "orient": "tall",
       "videos": [],
       "featured": false
