@@ -554,12 +554,12 @@
       "name": "Blockgrove",
       "kind": "game",
       "line": "An 8×8 block puzzle that grows a garden.",
-      "text": "Place blocks in a wooden tray and clear lines. Every line you clear waters your garden.",
+      "text": "Place smooth pebbles on a mossy board. Fill a line and water runs along it, seedlings open and leaves lift off to grow your garden.",
       "points": [
         "A classic endless board",
         "A new daily board",
-        "60 quests",
-        "No timer"
+        "60 quests on a garden trail",
+        "Six boards, also a lily pond"
       ],
       "colors": {
         "bg": "#2f4a1c",
