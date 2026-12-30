@@ -449,9 +449,9 @@
       "name": "Unbolt",
       "kind": "game",
       "line": "A screw puzzle on a restorer’s workbench.",
-      "text": "Back out the screws, free the plates and restore an old typewriter, clock or radio piece by piece.",
+      "text": "Back out the screws in the right order, watch the plates fall, and restore an old typewriter, clock or radio piece by piece.",
       "points": [
-        "Hundreds of boards",
+        "Hundreds of boards that get tougher",
         "20 antiques to restore",
         "A new daily board",
         "Hold the board for an X-ray view"
