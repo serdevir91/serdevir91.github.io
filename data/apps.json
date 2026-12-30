@@ -353,10 +353,11 @@
       "name": "Roadster Challenge",
       "kind": "game",
       "line": "Dodge traffic, outrun the police, flip over the wreck.",
-      "text": "An endless street race for one thumb. Ride the walls, jump the pileups and see how long you can keep the police behind you.",
+      "text": "An endless street race for one thumb. Ride the walls, jump the pileups and see how long you can keep the police behind you, in rain, snow and neon nights.",
       "points": [
         "19 cars",
         "Ramps, wall rides and mid-air flips",
+        "Weather in every district",
         "Police chases and boss drivers",
         "Works offline"
       ],
@@ -586,9 +587,9 @@
       "name": "Mixmere",
       "kind": "game",
       "line": "Pour paint until you hit the colour.",
-      "text": "You get a target colour and a few paints. Pour, blend and match it in as few moves as you can.",
+      "text": "You get a target colour and a few dishes of wet paint. Pour, watch the colours swirl together and match the target in as few moves as you can.",
       "points": [
-        "300 puzzles",
+        "300 puzzles in six painted worlds",
         "A daily mix shared by all players",
         "Colour-blind assist",
         "No timer"
