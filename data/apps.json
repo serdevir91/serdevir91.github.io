@@ -620,12 +620,13 @@
       "name": "Wordloom",
       "kind": "game",
       "line": "Swipe letters and weave a tapestry.",
-      "text": "A crossword you fill by swiping letters. Each level weaves one band of a tapestry from Kyoto, Marrakech, Lisbon and nine more cities.",
+      "text": "A crossword you fill by swiping letters. Every word becomes real cloth, stitched to the next one, and each level weaves one band of a tapestry from Kyoto, Marrakech, Lisbon and nine more cities.",
       "points": [
         "180 levels",
         "12 tapestries",
         "A daily weave and a word of the day",
-        "Works offline"
+        "Six loom themes, three of them free",
+    "Works offline"
       ],
       "colors": {
         "bg": "#7c2350",
