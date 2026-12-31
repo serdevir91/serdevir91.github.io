@@ -653,12 +653,13 @@
       "name": "Nightdelve",
       "kind": "game",
       "line": "Mine, craft and build by day. Survive the night.",
-      "text": "A 3D block world where you mine, craft and build, played as a run. Every level offers three powers and you keep one. Merchants, caravans and walled cities, castles and sky islands wait in nineteen biomes, and every seventh night a new boss comes for you.",
+      "text": "A 3D block world where you mine, craft and build, played as a run. Every level offers three powers and you keep one. Merchants, caravans and walled cities, castles and sky islands wait in nineteen biomes, and seven bosses wait in realms of their own. Classic Mode adds hunger, farming and a bed; in Creative Mode you fly and build without limits.",
       "points": [
         "1,300 blocks, 19 biomes and 14 kinds of animals",
         "Villages and cities to trade with and defend",
         "25 powers that stack and combine",
-        "Six bosses, a new one every seven nights",
+        "Seven bosses, each with a realm, a trick and a power to win",
+    "Three modes: Roguelike, Classic and Creative",
         "Works offline, no account"
       ],
       "colors": {
