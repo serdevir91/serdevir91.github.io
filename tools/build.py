@@ -107,7 +107,7 @@ KIND = {'game': 'Game', 'tool': 'Everyday tool', 'work': 'Work and making'}
 def top(here=''):
     """The menu. The portfolio (repository soner-portfolio, src/App.jsx) shows the same one."""
     items = ''.join(f'<a href="{href}"{" aria-current=page" if here == href else ""}>{label}</a>'
-                    for href, label in (('/', 'Apps'), (D['portfolio'], 'Portfolio'), ('/contact/', 'Contact')))
+                    for href, label in (('/', 'Apps'), (D['portfolio'], 'Portfolio'), ('/office/', 'Office'), ('/contact/', 'Contact')))
     return (f'<header class="top"><div class="wrap"><a class="brand" href="/"><img src="/icons/mark.svg" alt="" width="30" height="28">Erdevir <span>Labs</span></a>'
             f'<nav aria-label="Main">{items}</nav></div></header>')
 
@@ -339,6 +339,31 @@ def contact():
 '''
 
 
+def office():
+    """The live 3D office. office/office.js draws it; the server adds /office/state.json (engines/office_status.py on the Mac)."""
+    v = {n: f'/office/{n}?v=' + hashlib.sha256((ROOT / 'office' / n).read_bytes()).hexdigest()[:10] for n in ('office.js', 'office.css')}
+    return f'''{head('The live office of Erdevir Labs', 'A small 3D office where every figure is a real automation of Erdevir Labs. See who is working right now and which job comes next.', '/office/', '#000000', '/office/cover.png')}
+<link rel="stylesheet" href="{v['office.css']}">
+</head>
+<body class="office" data-mode="public">
+{top('/office/')}
+<main class="stage">
+<canvas id="c" aria-label="A 3D office seen from above. The list beside it has the same information."></canvas>
+<div id="tags" class="tags"></div>
+<div class="copy"><h1 id="title"><span>The office</span><span>runs itself</span></h1><p id="intro"></p></div>
+<ul id="legend"></ul>
+<div class="tools"><button type="button" id="whole" hidden></button><button type="button" id="tour"></button><button type="button" id="lang"></button></div>
+<div class="day" aria-hidden="true"><p><span id="dayname"></span><output id="daytext"></output></p><div id="track" class="track"></div></div>
+<p id="stale" class="stale" role="status" hidden></p>
+</main>
+<aside id="panel" class="panel"></aside>
+<noscript><p class="stale">This page needs JavaScript.</p></noscript>
+<script type="module" src="{v['office.js']}"></script>
+</body>
+</html>
+'''
+
+
 def sent():
     return f'''{head('Question sent', 'Your question was sent to Erdevir Labs.', '/contact/sent.html', '#000000', '/icons/cover.png')}
 <meta name="robots" content="noindex">
@@ -391,11 +416,12 @@ if __name__ == '__main__':
         p = ROOT / 'apps' / a['id'] / 'index.html'
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(page(a))
+    (ROOT / 'office/index.html').write_text(office())
     (ROOT / 'contact').mkdir(exist_ok=True)
     (ROOT / 'contact/index.html').write_text(contact())
     (ROOT / 'contact/sent.html').write_text(sent())
     (ROOT / 'contact/privacy.html').write_text(site_privacy())
-    urls = ['/', '/contact/'] + [f'/apps/{a["id"]}/' for a in APPS]
+    urls = ['/', '/contact/', '/office/'] + [f'/apps/{a["id"]}/' for a in APPS]
     (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                       + ''.join(f'<url><loc>{SITE}{u}</loc></url>\n' for u in urls) + '</urlset>\n')
     print(len(APPS), 'apps')
