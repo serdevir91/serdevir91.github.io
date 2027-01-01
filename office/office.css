@@ -91,7 +91,17 @@ button.row:hover strong,a.row:hover strong{color:var(--mint)}
 .office .post p{margin:.15rem 0 0;color:var(--text);white-space:pre-line;overflow-wrap:anywhere}
 .office .help{display:flex;align-items:center;gap:.7rem;margin-top:1.2rem!important}
 
-@media (max-width:58rem),(max-aspect-ratio:1/1){
+@media (max-width:58rem) and (min-aspect-ratio:5/4),(max-height:32rem) and (min-aspect-ratio:5/4){   /* phone on its side */
+  body.office{grid-template-columns:minmax(0,1fr) 17rem}
+  .office .top .wrap{min-height:2.75rem}
+  .office .copy{left:1.25rem;top:.2rem}.office .copy h1{font-size:1.5rem}
+  .office .copy p,.office #legend,.office .day{display:none}
+  .office .tools{right:.6rem;top:.2rem;gap:.35rem}.office .tools button{font-size:.84rem;padding:.3rem .62rem}
+  .office .panel{margin:0 .6rem .6rem 0;padding:1rem}
+  .office .long{display:none}.office .short{display:inline}
+  .office .room{font-size:.7rem;padding:.2rem .38rem;gap:.3rem}.office .who{font-size:.66rem}.office .bubble{font-size:.8rem;max-width:13rem}
+}
+@media (max-width:58rem) and (max-aspect-ratio:5/4),(max-aspect-ratio:1/1){
   body.office{grid-template:auto minmax(0,54fr) minmax(0,46fr)/minmax(0,1fr)}
   .office .copy{left:1.25rem;top:.5rem}
   .office .copy h1{font-size:1.6rem}
