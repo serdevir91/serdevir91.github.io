@@ -523,12 +523,12 @@
       "id": "yansi",
       "name": "Yansi",
       "kind": "tool",
-      "line": "Your own Mac or PC, on your phone.",
-      "text": "Yansi shows your computer’s screen on another device and lets you control it. It connects directly, encrypts everything and needs no account.",
+      "line": "Any screen, on any of your devices.",
+      "text": "Yansi shows the screen of your Mac, PC or Android phone on another device and lets you control it. It connects directly, encrypts everything and needs no account.",
       "points": [
         "Sharp, low-delay video",
         "Touch, trackpad, keyboard and mouse",
-        "Pair once with a 6-digit code",
+        "Pair once with a QR code",
         "Open source"
       ],
       "colors": {
